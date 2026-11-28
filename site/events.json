@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "curated_snapshot": "2026-11-14",
   "coverage_note": "Coverage is expanding across Canada, USA and Mexico. Automated listings come from structured organizer calendars and event pages; check official details before travel.",
   "auto_imported": 31,
@@ -6647,6 +6647,23 @@
       "registration_reminder_url": "/reminders/38439899fc72.ics"
     },
     {
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "name": "CKNA Spring Nationals",
+      "organizer": "Cup Karts North America",
+      "venue": "Charlotte Motor Speedway Kart Track",
+      "city": "Concord",
+      "region": "NC",
+      "country": "USA",
+      "level": "National",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "Briggs LO206",
+      "source": "https://www.cupkarts.com/ckna-news/2027-summer-nats-announcement/",
+      "notes": "Official published 2027 organizer calendar; subject to change.",
+      "id": "manual-c7fd3f8d"
+    },
+    {
       "start": "2027-03-06",
       "end": "2027-03-07",
       "name": "Tri-C Club Series Championship Round 2",
@@ -6740,6 +6757,23 @@
         "f998c938c8b8"
       ],
       "registration_reminder_url": "/reminders/f6380f404a97.ics"
+    },
+    {
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "name": "BRKC Fun Race Day",
+      "organizer": "Black River Kart Club",
+      "venue": "Lorain Ohio KartPlex",
+      "city": "Lorain",
+      "region": "OH",
+      "country": "USA",
+      "level": "Club",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.blackriverkartclub.com/event-calendar",
+      "notes": "Official published 2027 organizer calendar; subject to change.",
+      "id": "manual-16a7c27f"
     },
     {
       "start": "2027-03-20",
@@ -6900,6 +6934,23 @@
       "notes": "Verified against Tri-C Karters official 2027 Club Series schedule on 2026-11-21; existing JSON record retained.",
       "id": "6fdf655644b7",
       "registration_reminder_url": "/reminders/6fdf655644b7.ics"
+    },
+    {
+      "start": "2027-04-03",
+      "end": "2027-04-04",
+      "name": "BRKC Fun Race Days",
+      "organizer": "Black River Kart Club",
+      "venue": "Lorain Ohio KartPlex",
+      "city": "Lorain",
+      "region": "OH",
+      "country": "USA",
+      "level": "Club",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.blackriverkartclub.com/event-calendar",
+      "notes": "Official published 2027 organizer calendar; subject to change.",
+      "id": "manual-feea8ea9"
     },
     {
       "start": "2027-04-09",
@@ -7678,6 +7729,23 @@
       "registration_reminder_url": "/reminders/b31d463c5812.ics"
     },
     {
+      "start": "2027-07-30",
+      "end": "2027-08-01",
+      "name": "CKNA Summer Nationals",
+      "organizer": "Cup Karts North America",
+      "venue": "Lorain Ohio KartPlex",
+      "city": "Lorain",
+      "region": "OH",
+      "country": "USA",
+      "level": "National",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "Briggs LO206",
+      "source": "https://www.cupkarts.com/ckna-news/2027-summer-nats-announcement/",
+      "notes": "Official published 2027 organizer calendar; subject to change.",
+      "id": "manual-e9c0cafc"
+    },
+    {
       "start": "2027-07-31",
       "end": "2027-08-01",
       "name": "Tri-C Club Series Championship Round 6",
@@ -8054,6 +8122,23 @@
       "notes": "",
       "id": "e20c2c6e791e",
       "registration_reminder_url": "/reminders/e20c2c6e791e.ics"
+    },
+    {
+      "start": "2027-09-30",
+      "end": "2027-10-03",
+      "name": "CKNA Grand Nationals 11",
+      "organizer": "Cup Karts North America",
+      "venue": "New Castle Motorsports Park",
+      "city": "New Castle",
+      "region": "IN",
+      "country": "USA",
+      "level": "National",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "Briggs LO206",
+      "source": "https://www.cupkarts.com/ckna-news/2027-summer-nats-announcement/",
+      "notes": "Official published 2027 organizer calendar; subject to change.",
+      "id": "manual-1726a778"
     },
     {
       "start": "2027-10-01",
