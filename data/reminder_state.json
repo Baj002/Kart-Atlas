@@ -1439,6 +1439,51 @@
       "registration_deadline": "",
       "sequence": 1,
       "cancelled": true
+    },
+    "01329c70c108": {
+      "id": "01329c70c108",
+      "name": "CKNA Spring Nationals",
+      "source": "https://www.cupkarts.com/ckna-news/2027-summer-nats-announcement/",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
+    },
+    "029b14016c0c": {
+      "id": "029b14016c0c",
+      "name": "BRKC Fun Race Day",
+      "source": "https://www.blackriverkartclub.com/event-calendar",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
+    },
+    "ff266498687f": {
+      "id": "ff266498687f",
+      "name": "BRKC Fun Race Days",
+      "source": "https://www.blackriverkartclub.com/event-calendar",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
+    },
+    "c9eddfde7b49": {
+      "id": "c9eddfde7b49",
+      "name": "CKNA Summer Nationals",
+      "source": "https://www.cupkarts.com/ckna-news/2027-summer-nats-announcement/",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
+    },
+    "b3299f2514d3": {
+      "id": "b3299f2514d3",
+      "name": "CKNA Grand Nationals 11",
+      "source": "https://www.cupkarts.com/ckna-news/2027-summer-nats-announcement/",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
     }
   }
 }

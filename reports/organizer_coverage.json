@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:59:28+00:00",
+  "generated_at": "2026-11-28T20:57:17+00:00",
   "scope": "Competition circuit karting; unknown classes are not excluded",
   "coverage_note": "Registry entries are research targets, not a census. No future dates does not establish season completion or non-announcement.",
   "summary": {
@@ -10,7 +10,7 @@
       "excluded": 2
     },
     "with_configured_sources": 88,
-    "with_reached_sources": 76,
+    "with_reached_sources": 77,
     "with_health_issues": 17,
     "unmatched_races": 26
   },
@@ -3197,23 +3197,29 @@
         {
           "year": 2027,
           "status": "indexed_future_events",
-          "indexed_events": 5,
-          "upcoming_events": 5,
+          "indexed_events": 8,
+          "upcoming_events": 8,
           "recently_verified_upcoming": 0,
           "unconfirmed_future_event_ids": [
             "e64570934a25",
+            "01329c70c108",
             "2821c791923d",
             "5891551821b8",
             "38531d672560",
-            "6c285936039d"
+            "c9eddfde7b49",
+            "6c285936039d",
+            "b3299f2514d3"
           ],
           "declaration": null,
           "event_ids": [
             "e64570934a25",
+            "01329c70c108",
             "2821c791923d",
             "5891551821b8",
             "38531d672560",
-            "6c285936039d"
+            "c9eddfde7b49",
+            "6c285936039d",
+            "b3299f2514d3"
           ]
         }
       ]
@@ -5245,7 +5251,9 @@
       "source_ids": [
         "monterrey-kart"
       ],
-      "sources_reached": [],
+      "sources_reached": [
+        "monterrey-kart"
+      ],
       "unhealthy_sources": [
         "monterrey-kart"
       ],
@@ -5268,7 +5276,7 @@
         },
         {
           "year": 2027,
-          "status": "source_unreachable",
+          "status": "no_dates_verified",
           "indexed_events": 0,
           "upcoming_events": 0,
           "recently_verified_upcoming": 0,
@@ -6186,10 +6194,12 @@
         {
           "year": 2027,
           "status": "indexed_future_events",
-          "indexed_events": 12,
-          "upcoming_events": 12,
+          "indexed_events": 14,
+          "upcoming_events": 14,
           "recently_verified_upcoming": 0,
           "unconfirmed_future_event_ids": [
+            "029b14016c0c",
+            "ff266498687f",
             "d91b5c05d9d5",
             "c70998fd1d60",
             "531fbed0797e",
@@ -6205,6 +6215,8 @@
           ],
           "declaration": null,
           "event_ids": [
+            "029b14016c0c",
+            "ff266498687f",
             "d91b5c05d9d5",
             "c70998fd1d60",
             "531fbed0797e",
@@ -6286,7 +6298,7 @@
       "name": "Cup Karts North America",
       "priority": 1,
       "reason": "source_health",
-      "upcoming_events": 5
+      "upcoming_events": 8
     },
     {
       "organizer_id": "grand-junction-winter",
@@ -6321,7 +6333,7 @@
       "name": "Black River Kart Club",
       "priority": 2,
       "reason": "published_dates_need_reverification",
-      "upcoming_events": 12
+      "upcoming_events": 14
     },
     {
       "organizer_id": "bb926de967",
