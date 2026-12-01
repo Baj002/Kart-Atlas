@@ -2478,16 +2478,22 @@
     {
       "id": "org-f298686f1d",
       "name": "Florida Karting Championship Series",
-      "aliases": [],
+      "aliases": [
+        "Florida Karting Championship",
+        "FLKC"
+      ],
       "country": "USA",
       "region": "FL",
       "venue": "Various",
       "city": "Various",
-      "primary_url": "",
-      "source_ids": [],
-      "scope_status": "needs_review",
-      "verification": "research_target",
-      "season_declarations": []
+      "primary_url": "https://floridakarting.com/schedule",
+      "source_ids": [
+        "flkc-official"
+      ],
+      "scope_status": "eligible",
+      "verification": "reviewed_organizer",
+      "season_declarations": [],
+      "scope_reason": "Official championship and class rules confirm owner-kart sprint competition."
     },
     {
       "id": "canada-east-kartsport",
