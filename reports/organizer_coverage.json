@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T03:54:23+00:00",
+  "generated_at": "2026-12-01T17:21:28+00:00",
   "scope": "Competition circuit karting; unknown classes are not excluded",
   "coverage_note": "Registry entries are research targets, not a census. No future dates does not establish season completion or non-announcement.",
   "summary": {
     "organizers": 158,
     "by_scope": {
-      "eligible": 76,
-      "needs_review": 80,
+      "eligible": 77,
+      "needs_review": 79,
       "excluded": 2
     },
-    "with_configured_sources": 88,
-    "with_reached_sources": 77,
+    "with_configured_sources": 89,
+    "with_reached_sources": 78,
     "with_health_issues": 16,
     "unmatched_races": 26
   },
@@ -5607,9 +5607,13 @@
       "organizer_id": "org-f298686f1d",
       "name": "Florida Karting Championship Series",
       "country": "USA",
-      "scope_status": "needs_review",
-      "source_ids": [],
-      "sources_reached": [],
+      "scope_status": "eligible",
+      "source_ids": [
+        "flkc-official"
+      ],
+      "sources_reached": [
+        "flkc-official"
+      ],
       "unhealthy_sources": [],
       "stale_sources": [],
       "review_candidates": 0,
@@ -5630,13 +5634,25 @@
         },
         {
           "year": 2027,
-          "status": "no_source_configured",
-          "indexed_events": 0,
-          "upcoming_events": 0,
+          "status": "indexed_future_events",
+          "indexed_events": 5,
+          "upcoming_events": 5,
           "recently_verified_upcoming": 0,
-          "unconfirmed_future_event_ids": [],
+          "unconfirmed_future_event_ids": [
+            "94f2d3e81107",
+            "d0702f883cb4",
+            "4fd510119b6b",
+            "9e3b23429083",
+            "5908f2aed347"
+          ],
           "declaration": null,
-          "event_ids": []
+          "event_ids": [
+            "94f2d3e81107",
+            "d0702f883cb4",
+            "4fd510119b6b",
+            "9e3b23429083",
+            "5908f2aed347"
+          ]
         }
       ]
     },
@@ -6339,6 +6355,13 @@
       "upcoming_events": 11
     },
     {
+      "organizer_id": "org-f298686f1d",
+      "name": "Florida Karting Championship Series",
+      "priority": 2,
+      "reason": "published_dates_need_reverification",
+      "upcoming_events": 6
+    },
+    {
       "organizer_id": "d9d74cf17f",
       "name": "Texas Sprint Racing Series",
       "priority": 2,
@@ -6365,13 +6388,6 @@
       "priority": 2,
       "reason": "published_dates_need_reverification",
       "upcoming_events": 2
-    },
-    {
-      "organizer_id": "org-f298686f1d",
-      "name": "Florida Karting Championship Series",
-      "priority": 2,
-      "reason": "source_not_configured",
-      "upcoming_events": 1
     },
     {
       "organizer_id": "dfa9031c7e",

@@ -1484,6 +1484,51 @@
       "registration_deadline": "",
       "sequence": 1,
       "cancelled": true
+    },
+    "94f2d3e81107": {
+      "id": "94f2d3e81107",
+      "name": "FLKC 2027 Season Opener",
+      "source": "https://floridakarting.com/schedule",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
+    },
+    "d0702f883cb4": {
+      "id": "d0702f883cb4",
+      "name": "FLKC 2027 Rounds 1 & 2",
+      "source": "https://floridakarting.com/schedule",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
+    },
+    "4fd510119b6b": {
+      "id": "4fd510119b6b",
+      "name": "FLKC 2027 Rounds 3 & 4",
+      "source": "https://floridakarting.com/schedule",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
+    },
+    "9e3b23429083": {
+      "id": "9e3b23429083",
+      "name": "FLKC 2027 Rounds 5 & 6",
+      "source": "https://floridakarting.com/schedule",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
+    },
+    "5908f2aed347": {
+      "id": "5908f2aed347",
+      "name": "FLKC 2027 Rounds 7 & 8",
+      "source": "https://floridakarting.com/schedule",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
     }
   }
 }
