@@ -2019,6 +2019,19 @@
       "timezone": "America/Denver",
       "verified_on": "2026-11-25",
       "category": "Official winter series; owner-kart classes only; rental classes excluded."
+    },
+    {
+      "id": "flkc-official",
+      "club": "Florida Karting Championship Series",
+      "country": "USA",
+      "region": "FL",
+      "city": "Various",
+      "venue": "Various",
+      "url": "https://floridakarting.com/schedule",
+      "mode": "watch",
+      "auto_import": false,
+      "level": "Regional",
+      "category": "Official owner-kart sprint championship schedule; verify race dates and venues before import."
     }
   ]
 }
