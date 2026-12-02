@@ -7033,6 +7033,23 @@
       "registration_reminder_url": "/reminders/e216105cbc71.ics"
     },
     {
+      "start": "2027-04-16",
+      "end": "2027-04-18",
+      "name": "RMC America's Trophy Rounds 1 & 2",
+      "organizer": "Race Rotax USA",
+      "venue": "NOLA Motorsports Park",
+      "city": "Avondale",
+      "region": "LA",
+      "country": "USA",
+      "level": "National",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "Rotax",
+      "source": "https://www.superkartsusa.com/event-schedules.html",
+      "notes": "Official SKUSA partnered/operated 2027 RMC schedule verified 2026-12-02; registration dates not confirmed.",
+      "id": "rmc-2027-2027-04-16"
+    },
+    {
       "start": "2027-04-17",
       "end": "2027-04-17",
       "name": "BRKC 2027 Championship Round 1",
@@ -7519,6 +7536,23 @@
       "registration_reminder_url": "/reminders/cc92d725c459.ics"
     },
     {
+      "start": "2027-06-18",
+      "end": "2027-06-20",
+      "name": "RMC America's Trophy Rounds 3 & 4",
+      "organizer": "Race Rotax USA",
+      "venue": "Motorsports Country Club of Cincinnati",
+      "city": "Batavia",
+      "region": "OH",
+      "country": "USA",
+      "level": "National",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "Rotax",
+      "source": "https://www.superkartsusa.com/event-schedules.html",
+      "notes": "Official SKUSA partnered/operated 2027 RMC schedule verified 2026-12-02; registration dates not confirmed.",
+      "id": "rmc-2027-2027-06-18"
+    },
+    {
       "start": "2027-06-25",
       "end": "2027-06-27",
       "name": "CKNA Canada Division Round 1 2027",
@@ -7802,6 +7836,23 @@
       "notes": "",
       "id": "b31d463c5812",
       "registration_reminder_url": "/reminders/b31d463c5812.ics"
+    },
+    {
+      "start": "2027-07-30",
+      "end": "2027-08-01",
+      "name": "RMC US Trophy Final Rounds 5 & 6",
+      "organizer": "Race Rotax USA",
+      "venue": "New Castle Motorsports Park",
+      "city": "New Castle",
+      "region": "IN",
+      "country": "USA",
+      "level": "National",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "Rotax",
+      "source": "https://www.superkartsusa.com/event-schedules.html",
+      "notes": "Official SKUSA partnered/operated 2027 RMC schedule verified 2026-12-02; registration dates not confirmed.",
+      "id": "rmc-2027-2027-07-30"
     },
     {
       "start": "2027-07-31",
