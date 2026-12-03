@@ -1,10 +1,10 @@
 {
-  "last_attempt": "2026-12-02T11:50:05+00:00",
-  "checked": 139,
+  "last_attempt": "2026-12-03T15:53:51+00:00",
+  "checked": 141,
   "total": 176,
   "feed_additions": 1,
-  "errors": 61,
+  "errors": 59,
   "is_complete": false,
-  "future_races": 128,
-  "trusted_sources_reached": 100
+  "future_races": 131,
+  "trusted_sources_reached": 98
 }

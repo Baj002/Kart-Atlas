@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:50:05+00:00",
+  "generated_at": "2026-12-03T15:53:51+00:00",
   "scope": "Competition circuit karting; unknown classes are not excluded",
   "coverage_note": "Registry entries are research targets, not a census. No future dates does not establish season completion or non-announcement.",
   "summary": {
@@ -11,7 +11,7 @@
     },
     "with_configured_sources": 89,
     "with_reached_sources": 78,
-    "with_health_issues": 16,
+    "with_health_issues": 17,
     "unmatched_races": 26
   },
   "organizers": [
@@ -3235,13 +3235,14 @@
         "rok-fwt-2027-orlando-confirmation"
       ],
       "sources_reached": [
-        "rok-usa-calendar",
-        "rok-sonoma-2027-official",
         "rok-fwt-2027-orlando-confirmation"
       ],
-      "unhealthy_sources": [],
+      "unhealthy_sources": [
+        "rok-usa-calendar",
+        "rok-sonoma-2027-official"
+      ],
       "stale_sources": [],
-      "review_candidates": 7,
+      "review_candidates": 0,
       "seasons": [
         {
           "year": 2026,
@@ -6126,17 +6127,23 @@
         {
           "year": 2027,
           "status": "indexed_future_events",
-          "indexed_events": 2,
-          "upcoming_events": 2,
+          "indexed_events": 5,
+          "upcoming_events": 5,
           "recently_verified_upcoming": 0,
           "unconfirmed_future_event_ids": [
             "9d51b4cf0d38",
-            "cf8994cf05e9"
+            "cf8994cf05e9",
+            "6be6d888e902",
+            "0f2e5890d1b7",
+            "b1e6db56b5f4"
           ],
           "declaration": null,
           "event_ids": [
             "9d51b4cf0d38",
-            "cf8994cf05e9"
+            "cf8994cf05e9",
+            "6be6d888e902",
+            "0f2e5890d1b7",
+            "b1e6db56b5f4"
           ]
         }
       ]
@@ -6299,6 +6306,13 @@
   ],
   "priorities": [
     {
+      "organizer_id": "d460c1ee4c",
+      "name": "ROK Cup USA",
+      "priority": 1,
+      "reason": "source_health",
+      "upcoming_events": 11
+    },
+    {
       "organizer_id": "49a6e0d3b5",
       "name": "Tri-C Karters",
       "priority": 1,
@@ -6348,18 +6362,18 @@
       "upcoming_events": 12
     },
     {
-      "organizer_id": "d460c1ee4c",
-      "name": "ROK Cup USA",
-      "priority": 2,
-      "reason": "event_review",
-      "upcoming_events": 11
-    },
-    {
       "organizer_id": "org-f298686f1d",
       "name": "Florida Karting Championship Series",
       "priority": 2,
       "reason": "published_dates_need_reverification",
       "upcoming_events": 6
+    },
+    {
+      "organizer_id": "org-rmc-usa-2027",
+      "name": "Race Rotax USA",
+      "priority": 2,
+      "reason": "published_dates_need_reverification",
+      "upcoming_events": 5
     },
     {
       "organizer_id": "d9d74cf17f",
@@ -6381,13 +6395,6 @@
       "priority": 2,
       "reason": "published_dates_need_reverification",
       "upcoming_events": 4
-    },
-    {
-      "organizer_id": "org-rmc-usa-2027",
-      "name": "Race Rotax USA",
-      "priority": 2,
-      "reason": "published_dates_need_reverification",
-      "upcoming_events": 2
     },
     {
       "organizer_id": "dfa9031c7e",

@@ -1529,6 +1529,33 @@
       "registration_deadline": "",
       "sequence": 1,
       "cancelled": true
+    },
+    "6be6d888e902": {
+      "id": "6be6d888e902",
+      "name": "RMC America's Trophy Rounds 1 & 2",
+      "source": "https://www.superkartsusa.com/event-schedules.html",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
+    },
+    "0f2e5890d1b7": {
+      "id": "0f2e5890d1b7",
+      "name": "RMC America's Trophy Rounds 3 & 4",
+      "source": "https://www.superkartsusa.com/event-schedules.html",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
+    },
+    "b1e6db56b5f4": {
+      "id": "b1e6db56b5f4",
+      "name": "RMC US Trophy Final Rounds 5 & 6",
+      "source": "https://www.superkartsusa.com/event-schedules.html",
+      "registration_url": "",
+      "registration_deadline": "",
+      "sequence": 1,
+      "cancelled": true
     }
   }
 }
