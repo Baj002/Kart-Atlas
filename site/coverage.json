@@ -1,5 +1,50 @@
 {
-  "date_conflicts": [],
+  "date_conflicts": [
+    {
+      "id": "5d580cc95177",
+      "name": "ROK Sonoma Triple Crown 1 — Round 1",
+      "published_start": "2027-03-20",
+      "published_end": "2027-03-21",
+      "observed_start": "2027-04-17",
+      "observed_end": "2027-04-18",
+      "published_source": "https://rokcupusa.com/calendar/",
+      "observed_source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/",
+      "note": "Date windows differ. Verify event activities and race dates before changing the listing."
+    },
+    {
+      "id": "e216105cbc71",
+      "name": "ROK Sonoma Triple Crown 1 — Round 2",
+      "published_start": "2027-04-16",
+      "published_end": "2027-04-18",
+      "observed_start": "2027-05-01",
+      "observed_end": "2027-05-02",
+      "published_source": "https://rokcupusa.com/calendar/",
+      "observed_source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/",
+      "note": "Date windows differ. Verify event activities and race dates before changing the listing."
+    },
+    {
+      "id": "1bb0a6b3dee8",
+      "name": "ROK Sonoma Triple Crown 1 — Round 3",
+      "published_start": "2027-05-01",
+      "published_end": "2027-05-02",
+      "observed_start": "2027-06-05",
+      "observed_end": "2027-06-06",
+      "published_source": "https://rokcupusa.com/calendar/",
+      "observed_source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/",
+      "note": "Date windows differ. Verify event activities and race dates before changing the listing."
+    },
+    {
+      "id": "45b67f87c40b",
+      "name": "ROK Fest West",
+      "published_start": "2027-06-05",
+      "published_end": "2027-06-06",
+      "observed_start": "2027-07-17",
+      "observed_end": "2027-07-18",
+      "published_source": "https://rokcupusa.com/calendar/",
+      "observed_source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/",
+      "note": "Date windows differ. Verify event activities and race dates before changing the listing."
+    }
+  ],
   "by_region": [
     {
       "country": "Canada",
@@ -161,7 +206,7 @@
       "upcoming_races": 31,
       "directory_leads": 9,
       "organizer_sources": 6,
-      "organizer_sources_reached": 4
+      "organizer_sources_reached": 5
     },
     {
       "country": "USA",
@@ -1145,85 +1190,49 @@
       "review_notices": 0
     },
     "html": {
-      "responses": 339,
-      "race_observations": 45,
+      "responses": 332,
+      "race_observations": 52,
       "review_notices": 0
     },
     "pdf-text": {
-      "responses": 50,
+      "responses": 46,
       "race_observations": 3,
-      "review_notices": 1
+      "review_notices": 2
     }
   },
   "excluded_asset_leads": 7,
-  "generated_at": "2026-12-03T15:53:51+00:00",
+  "generated_at": "2026-12-04T21:29:58+00:00",
   "scope": "Canada, USA, Mexico",
   "coverage_note": "Source reach measures this scan only. Directory leads are not a census of active clubs; race recall is unknown.",
   "sources_attempted": 176,
-  "sources_reached": 141,
-  "unique_hosts_attempted": 130,
-  "unique_hosts_reached": 100,
-  "source_reach_percent": 80.1,
-  "trusted_sources_reached": 98,
-  "pages_reached": 406,
-  "errors": 59,
+  "sources_reached": 139,
+  "unique_hosts_attempted": 135,
+  "unique_hosts_reached": 101,
+  "source_reach_percent": 79.0,
+  "trusted_sources_reached": 100,
+  "pages_reached": 395,
+  "errors": 61,
   "changed_pages": [
     {
-      "url": "https://goodwoodkartways.com/events/?ical=1",
-      "club": "Toronto Racing Association of Karters / Goodwood Kartways",
-      "race_observations": 0,
-      "note": "Page content changed; changes outside supported structured fields need review."
-    },
-    {
-      "url": "https://www.motorsportreg.com/events/2026-27-annual-trailer-reserved-paddock-parking-strathmore-motorsports-606994",
-      "club": "Calgary Kart Racing Club",
-      "race_observations": 0,
-      "note": "Page content changed; changes outside supported structured fields need review."
-    },
-    {
-      "url": "https://www.motorsportreg.com/events/2026-seacan-reserved-paddock-parking-strathmore-motorsports-park-calgary-660213",
-      "club": "Calgary Kart Racing Club",
-      "race_observations": 0,
-      "note": "Page content changed; changes outside supported structured fields need review."
-    },
-    {
-      "url": "https://goodwoodkartways.com/trak/",
-      "club": "Toronto Racing Association of Karters",
-      "race_observations": 0,
-      "note": "Page content changed; changes outside supported structured fields need review."
-    },
-    {
-      "url": "https://hamiltonkartingcomplex.com/wp-json/tribe/events/v1/",
-      "club": "Hamilton Regional Kart Club",
-      "race_observations": 0,
-      "note": "Page content changed; changes outside supported structured fields need review."
-    },
-    {
-      "url": "https://www.ntkarters.com/calendar.html",
+      "url": "https://www.ntkarters.com/racing-info/links.html",
       "club": "North Texas Karters",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://www.ntkarters.com/racing-info/karting-resources-2.html",
+      "url": "https://www.ntkarters.com/racing-info/transponders.html",
       "club": "North Texas Karters",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://www.ntkarters.com/racing-info/safety-video.html",
+      "url": "https://www.ntkarters.com/racing-info/schedule-a-test-drive.html",
       "club": "North Texas Karters",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://www.ntkarters.com/racing-info/points.html",
-      "club": "North Texas Karters",
-      "race_observations": 0,
-      "note": "Page content changed; changes outside supported structured fields need review."
-    },
-    {
-      "url": "https://www.ntkarters.com/racing-info/ntk-rulebook.html",
+      "url": "https://www.ntkarters.com/racing-info/safety-gear.html",
       "club": "North Texas Karters",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
@@ -1259,19 +1268,13 @@
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://nhka.net/schedule/",
-      "club": "New Hampshire Karting Association",
+      "url": "https://ovrp.net/calendar/list/",
+      "club": "Oakland Valley Race Park",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://badgerkartclub.com/",
-      "club": "Badger Kart Club",
-      "race_observations": 0,
-      "note": "Page content changed; changes outside supported structured fields need review."
-    },
-    {
-      "url": "https://ovrp.net/calendar/list/?eventDisplay=past",
+      "url": "https://ovrp.net/calendar",
       "club": "Oakland Valley Race Park",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
@@ -1295,19 +1298,25 @@
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://musiccitykartplex.com/events/next-gen-karting-academy",
+      "url": "https://musiccitykartplex.com/group-events",
       "club": "Music City Kartplex",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://musiccitykartplex.com/calendar",
+      "url": "https://musiccitykartplex.com/series/schedule",
       "club": "Music City Kartplex",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://musiccitykartplex.com/faq",
+      "url": "https://musiccitykartplex.com/events/sim",
+      "club": "Music City Kartplex",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "https://musiccitykartplex.com/events",
       "club": "Music City Kartplex",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
@@ -1316,6 +1325,12 @@
       "url": "https://www.racekarts.com/index.php?option=com_dpcalendar&task=ical.download&id=39",
       "club": "Gulf Coast Karters / Greater Houston Race Series",
       "race_observations": 1,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "https://quakercitymotorsportspark.com/wp-json/tribe/events/v1/",
+      "club": "Quaker City Karting Series",
+      "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
@@ -1337,26 +1352,26 @@
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://www.coloradokartingtour.com/wp-json/tribe/events/v1/",
-      "club": "Colorado Karting Tour",
-      "race_observations": 0,
-      "note": "Page content changed; changes outside supported structured fields need review."
-    },
-    {
       "url": "https://carolinamotorsportspark.com/events/?ical=1",
       "club": "Carolina Motorsports Park — Kart Track",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://carolinamotorsportspark.com/event/rental-karting-6/",
+      "url": "https://carolinamotorsportspark.com/event/rental-karting-7/",
       "club": "Carolina Motorsports Park — Kart Track",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://carolinamotorsportspark.com/event/kart-owner-practice-86/",
+      "url": "https://carolinamotorsportspark.com/events/list/?shortcode=1ef2788c&ical=1",
       "club": "Carolina Motorsports Park — Kart Track",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "https://racemph.com/wp-json/tribe/events/v1/",
+      "club": "Ignite Karting Nebraska / Motorsport Park Hastings",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
@@ -1397,14 +1412,44 @@
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
+      "url": "https://www.smka.org/club-schedule/?ical=1",
+      "club": "Santa Maria Karting Association — Club Racing",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "https://www.smka.org/wp-json/tribe/events/v1/",
+      "club": "Santa Maria Karting Association — Club Racing",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "https://www.smka.org/club-schedule/",
+      "club": "Santa Maria Karting Association — Club Racing",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
       "url": "https://stockholmkartingcenter.com/events/?ical=1",
       "club": "Stockholm Karting Center — SKC Racing Series",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://www.roadamerica.com/karting-club",
-      "club": "Road America Karting Club",
+      "url": "https://stockholmkartingcenter.com/wp-json/tribe/events/v1/events/?categories=upcoming-events",
+      "club": "Stockholm Karting Center — SKC Racing Series",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "https://www.racerotax.com/2027-rmc-season-update-winter-trophy-location-grand-finals-tickets-and-prizes",
+      "club": "Race Rotax USA",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "https://www.racerotax.com/skusa-and-karting-solutions-group-partner-to-deliver-more-than-340-000-in-2027-winter-series-and-winter-trophy-prizes-incentives-to-return-value-directly-to-racers-and-teams",
+      "club": "Race Rotax USA",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
@@ -1415,8 +1460,20 @@
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
+      "url": "https://www.caccautosport.org/affiliates/",
+      "club": "CACC affiliated karting clubs",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
       "url": "https://www.caccautosport.org/wp-json/tribe/events/v1/",
       "club": "CACC affiliated karting clubs",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "https://hamiltonkartingcomplex.com/events/list/?tribe-bar-date=2026-08-09&ical=1",
+      "club": "Hamilton Regional Kart Club",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
@@ -1427,19 +1484,13 @@
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://amp.motorsportreg.com/calendar/karting/",
+      "url": "https://amp.motorsportreg.com/events/amp-moonshine-series-round-1-2-atlanta-motorsports-park-760668",
       "club": "AMP Kart Racing",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://amp.motorsportreg.com/venues/atlanta-motorsports-park-dawsonville-ga",
-      "club": "AMP Kart Racing",
-      "race_observations": 0,
-      "note": "Page content changed; changes outside supported structured fields need review."
-    },
-    {
-      "url": "https://amp.motorsportreg.com/events/axs-autocross-series-time-attack-may-8-2027-atlanta-motorsports-park-437474",
+      "url": "https://amp.motorsportreg.com/calendar",
       "club": "AMP Kart Racing",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
@@ -1451,44 +1502,62 @@
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "http://www.portlandkarting.com/",
-      "club": "Portland Karting Association",
+      "url": "http://www.gamebridgegokarts.com/",
+      "club": "http://www.gamebridgegokarts.com/",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "http://www.portlandkarting.com/calendar",
-      "club": "Portland Karting Association",
+      "url": "https://gamebridgegokarts.com/bmp-racing-school/",
+      "club": "http://www.gamebridgegokarts.com/",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "http://www.smka.org/wp-json/tribe/events/v1/",
-      "club": "Santa Maria Karting Association",
+      "url": "https://gamebridgegokarts.com/parties-events/",
+      "club": "http://www.gamebridgegokarts.com/",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "http://www.spokanekarting.org/",
-      "club": "Spokane Kart Racing Association",
+      "url": "https://gamebridgegokarts.com/club-racing/",
+      "club": "http://www.gamebridgegokarts.com/",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     },
     {
-      "url": "https://canadiankartingnews.com/",
-      "club": "Canadian Karting News",
+      "url": "http://www.gamebridgegokarts.com/club-racing/",
+      "club": "Toronto Kart Club",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "https://gamebridgegokarts.com/club-racing/",
+      "club": "Toronto Kart Club",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "https://gamebridgegokarts.com/bmp-racing-school/",
+      "club": "Toronto Kart Club",
+      "race_observations": 0,
+      "note": "Page content changed; changes outside supported structured fields need review."
+    },
+    {
+      "url": "http://www.torontokartclub.com/",
+      "club": "http://www.torontokartclub.com",
       "race_observations": 0,
       "note": "Page content changed; changes outside supported structured fields need review."
     }
   ],
-  "event_candidates": 13,
+  "event_candidates": 20,
   "organizer_leads": 69,
-  "deferred_links": 704,
+  "deferred_links": 618,
   "future_races": 131,
   "by_country": {
     "Canada": {
-      "sources_attempted": 80,
-      "sources_reached": 64,
+      "sources_attempted": 86,
+      "sources_reached": 65,
       "trusted_sources": 42,
       "future_races": 4,
       "regions_with_races": [
@@ -1499,8 +1568,8 @@
       "directory_leads": 27
     },
     "USA": {
-      "sources_attempted": 92,
-      "sources_reached": 75,
+      "sources_attempted": 86,
+      "sources_reached": 72,
       "trusted_sources": 71,
       "future_races": 122,
       "regions_with_races": [
@@ -2258,34 +2327,34 @@
           "digest": "22600f017e962de4d19fe362b139d3fc5a85feab34e9d8db3d772c195cae3572"
         },
         {
-          "url": "https://www.motorsportreg.com/events/2026-27-annual-trailer-reserved-paddock-parking-strathmore-motorsports-606994",
+          "url": "https://www.motorsportreg.com/events/ckrc-2026-endurance-race-strathmore-motorsports-park-calgary-kart-racing-club-319783",
           "parser": "html",
           "events": 0,
-          "digest": "e4802aa6dffafe64d74c5e169c16a5a18107507ecdcf4afa49bc80f7ea3297f0"
+          "digest": "a82bad7ef102d4de8c0e3ab483457588839b3dc2034084262968fe4a2f567595"
         },
         {
-          "url": "https://www.motorsportreg.com/events/2026-seacan-reserved-paddock-parking-strathmore-motorsports-park-calgary-660213",
+          "url": "https://www.motorsportreg.com/events/kid-kart-monday-sep-14th-strathmore-motorsports-park-calgary-racing-club-463510",
           "parser": "html",
           "events": 0,
-          "digest": "3a5d1788d642dae4553e802cdb195e2be67d225ae5f1187dec743c2aeb9e7d58"
+          "digest": "20a49f96f3f609f7b885e4d0bd26b2a8f18ecc1d0e311e5cd4db6bf7dd76410b"
         },
         {
-          "url": "https://www.motorsportreg.com/events/2026-ckrc-awards-banquet-ross-glen-hall-calgary-kart-racing-club-998074",
+          "url": "https://www.motorsportreg.com/events/ckrc-race-10-strathmore-motorsports-park-calgary-kart-racing-club-846894",
           "parser": "html",
           "events": 0,
-          "digest": "1152e4e6fa4ef6659c47bcb0cd300255328791247a4831873c3e39b3015e10e0"
+          "digest": "b6fb9273435db1954078c38932800d3d8b0b2184480fb8678672fe0da1a7e8a6"
         },
         {
-          "url": "https://www.motorsportreg.com/events/end-of-year-work-party-sep-27th-2025-strathmore-motorsports-park-calgary-298194",
+          "url": "https://www.motorsportreg.com/events/kid-kart-monday-sep-7th-strathmore-motorsports-park-calgary-racing-club-833282",
           "parser": "html",
           "events": 0,
-          "digest": "eed291724fdaa36ed94c917ec627be1699020d3af278ea6967b1736e439e088e"
+          "digest": "7580aedb299b3d43d72af171b2d4ebb7d9fd2bdb0238845222027a3de04698db"
         }
       ],
       "feeds": [],
       "documents": [],
       "errors": [],
-      "remaining_links": 40
+      "remaining_links": 38
     },
     {
       "source_id": "edkra",
@@ -2351,28 +2420,28 @@
           "digest": "a9fce65ed5968f103fac1be3a050843e3936b2eb93d54b9ace7e7ce76df4c6f7"
         },
         {
-          "url": "https://www.westcoastkartclub.ca/events/bc-regional-vika-3bmdh?format=ical",
+          "url": "https://www.westcoastkartclub.ca/events/oi7lc5e04kfkrv3ddl0zgm9tnkdtws-d46xd-8hh8w-y58ed-xzdba-xwasd?format=ical",
           "parser": "ics",
           "events": 0,
-          "digest": "58bf562966def99502637c24b7c84e61bea30abb7e7424f81b37a33bd8a72e7e"
+          "digest": "b281e6d727c2a6153e23a08b74d402f489aa18374076e61ed57c47e281f1295c"
         },
         {
-          "url": "https://www.westcoastkartclub.ca/events/wckc-race-1-p9494-gnktp?format=ical",
+          "url": "https://www.westcoastkartclub.ca/events/bc-regional-vika-k9hpc?format=ical",
           "parser": "ics",
           "events": 0,
-          "digest": "075d81991c41a577e68a232fa37ab745c53522b8b04cbbce2f6f54a3246e8321"
+          "digest": "31327beb64b9d4e0657e21b0bf40de341def9e6236c5313833b355be2c9cbe24"
         },
         {
-          "url": "https://www.westcoastkartclub.ca/events/oi7lc5e04kfkrv3ddl0zgm9tnkdtws-d46xd-8hh8w-y58ed-xzdba-xwasd-xr3pl?format=ical",
+          "url": "https://www.westcoastkartclub.ca/events/gmr-track-maintenance-1-tysxx-mrn6m-pdlsp-fl2j7-3xl7c-6t7xw-3bg58-ft57a-8nsch?format=ical",
           "parser": "ics",
           "events": 0,
-          "digest": "e424b0a462fec4735c5c3702134e0086386b3192d0cf8e6d8f4e8538a72cd402"
+          "digest": "b9844f69684a0b1462d28dc03eea3f3bbca0481c0f55c1f2fd6173f1f9a62e49"
         },
         {
-          "url": "https://www.westcoastkartclub.ca/events/gmr-track-maintenance-1-r7jml-4ka39?format=ical",
+          "url": "https://www.westcoastkartclub.ca/events/oi7lc5e04kfkrv3ddl0zgm9tnkdtws-d46xd-8hh8w-y58ed-xzdba-j3seh?format=ical",
           "parser": "ics",
           "events": 0,
-          "digest": "b4c87137cb7616b4b8811260f252e41e1c12037a52a745fc70e1971865b4ca41"
+          "digest": "5ab8812d3bae832baa3f80512e232412b3b0d6c380fbe4f7fb8005a1768454b5"
         }
       ],
       "feeds": [
@@ -2566,39 +2635,36 @@
           "digest": "edc4b76ef5d135a48213576cd29a17dec8a05515cc31e029e1cf7fdba21459df"
         },
         {
-          "url": "https://hamiltonkartingcomplex.com/wp-json/tribe/events/v1/",
+          "url": "https://hamiltonkartingcomplex.com/cmi-racing-league/",
           "parser": "html",
           "events": 0,
-          "digest": "a10bb27c282ab596ee3a731eda338067ad140a8ab10f9580358295b34820593c"
+          "digest": "cfa9b51607c97ef9846c8719bd26c4b9f1d45b97cf0e4497d5892e89c738f7d3"
         },
         {
-          "url": "https://hamiltonkartingcomplex.com/special-events/",
+          "url": "https://hamiltonkartingcomplex.com/event/race-of-champions-arrive-drive/",
           "parser": "html",
           "events": 0,
-          "digest": "02c2131f6cca37486540a6e2f67838e456e0c6f0396f6a6164418e12508fa216"
-        },
-        {
-          "url": "https://hamiltonkartingcomplex.com/wp-content/uploads/Friday-Schedule-Round-1-2026.pdf",
-          "parser": "pdf-text",
-          "events": 0,
-          "pdf_pages": 1,
-          "notice": null,
-          "digest": "7b996bc96929054f78c3563cd82b6921ea7f1c2bad53a181b3b8f8190c12135a"
+          "digest": "7dfba71903beab906c3a41391a62551ad51cdeb0b32933fdd9cbb07b77e32a25"
         }
       ],
       "feeds": [
         "https://hamiltonkartingcomplex.com/events/?ical=1"
       ],
       "documents": [
-        "https://hamiltonkartingcomplex.com/wp-content/uploads/Friday-Schedule-Round-1-2026.pdf"
+        "https://hamiltonkartingcomplex.com/wp-content/uploads/Canadian-Mini-Indy-Racing-and-Practice-Schedule.pdf",
+        "https://hamiltonkartingcomplex.com/wp-content/uploads/Canadian-Mini-Indy-Rules-and-Regulations.pdf"
       ],
       "errors": [
         {
           "url": "https://hamiltonkartingcomplex.com/events/?ical=1",
           "error": "ValueError: Page contains too little usable text"
+        },
+        {
+          "url": "https://hamiltonkartingcomplex.com/wp-content/uploads/Canadian-Mini-Indy-Racing-and-Practice-Schedule.pdf",
+          "error": "ValueError: Response exceeds size limit"
         }
       ],
-      "remaining_links": 13
+      "remaining_links": 15
     },
     {
       "source_id": "nckc",
@@ -2718,28 +2784,28 @@
           "digest": "fdb63d335957c25f8d4e57c246245c5f61368bd69c909c12ee2e73de41ce298d"
         },
         {
-          "url": "https://www.ntkarters.com/racing-info/karting-resources-2.html",
+          "url": "https://www.ntkarters.com/racing-info/links.html",
           "parser": "html",
           "events": 0,
-          "digest": "57908ff7e93e2b5d78a78b60e19aa381fd7e75ab15cc129b28a60a801b898937"
+          "digest": "b89de90395e819c2d54ea3466f1c71e76d1dd261660a3fd8b84b3c376a5b67eb"
         },
         {
-          "url": "https://www.ntkarters.com/racing-info/safety-video.html",
+          "url": "https://www.ntkarters.com/racing-info/transponders.html",
           "parser": "html",
           "events": 0,
-          "digest": "52d154c092eab8242f3472d8e204024c9c3fc326b8c1f48918f055c4600c94aa"
+          "digest": "3a94c6e94461370c3375a64b3d8f01569721115d7cf7b13f39894ef74a583598"
         },
         {
-          "url": "https://www.ntkarters.com/racing-info/points.html",
+          "url": "https://www.ntkarters.com/racing-info/schedule-a-test-drive.html",
           "parser": "html",
           "events": 0,
-          "digest": "d389a2393b0d921b8c919d1a671d5514251f06835a0c5d6d481f456a35ff429d"
+          "digest": "8c33ac34b476f1ef5972f8baf31b0fb577a9e83f68d947496c6f902d56f99bbe"
         },
         {
-          "url": "https://www.ntkarters.com/racing-info/ntk-rulebook.html",
+          "url": "https://www.ntkarters.com/racing-info/safety-gear.html",
           "parser": "html",
           "events": 0,
-          "digest": "74551f8cb6f3f6cf6035293486683da130ca8724912fec1543b289163e82b871"
+          "digest": "f67d58a988dcb7b3902a7ebf100ae634fd8b9062edf89fe39181ae5ba345f59b"
         }
       ],
       "feeds": [],
@@ -2760,13 +2826,13 @@
           "url": "https://www.superkartsusa.com/national/skusa-pro-tour/event-calendar.html",
           "parser": "html",
           "events": 0,
-          "digest": "5ba1db6e01181f920c9e36f7d5f86b21e6099c807f43b8406f9ae4e04b399d93"
+          "digest": "fd101f740447666b24c9b930e46a46e69c26de1f2d4413ea4180c04618b0cfdd"
         },
         {
           "url": "https://www.superkartsusa.com/event-schedules.html",
           "parser": "html",
           "events": 0,
-          "digest": "0e533192e268aeb16815838dcf440efb787372be96ecc968866fd5df738e74bc"
+          "digest": "742b7ce1de7e9957444d60f85ee6d3fbde391486effbcc9cf8fd8d68a913e356"
         }
       ],
       "feeds": [],
@@ -2790,28 +2856,28 @@
           "digest": "5efd817c6fd7b47b1182a73200f4f202f9825bf344f747ea89d4561f1c6821ce"
         },
         {
-          "url": "https://www.uspks.com/schedule/2026/lake-erie-grand-prix/",
+          "url": "https://www.uspks.com/schedule/2026/indiana-grand-prix/",
           "parser": "html",
           "events": 0,
-          "digest": "56ce54bc5ee172a2db08cc11898e644ead74c3bdeceffd7986134b4c10c62e68"
+          "digest": "84730478feacb00935f202680c5e9ea457cc208a13a84a4c3e7eaafafb15e843"
         },
         {
-          "url": "https://www.uspks.com/schedule/2027/carolina-grand-prix/",
+          "url": "https://www.uspks.com/schedule/2027/florida-grand-prix/",
           "parser": "html",
           "events": 0,
-          "digest": "6e84d7006c3598ea6c725d54009ff137a0f5c9c7686b036455394c0a261257d6"
+          "digest": "0a5a6cece2b73ebcfa1da23dc74e2960582a7bda1851d2db63163fee7fce5ad1"
         },
         {
-          "url": "https://www.uspks.com/schedule/2027/lake-erie-grand-prix/",
+          "url": "https://www.uspks.com/schedule/2027/rio-las-vegas/",
           "parser": "html",
           "events": 0,
-          "digest": "73b51ba0beb955d0f5ad49a0e2d4263f2ab801418f5f3b56638d074b25aa2b7f"
+          "digest": "fd1d71eedbc6eb00b9a7b8097bfaa4b2e75a8c5cba59d13412f885f2228d6246"
         },
         {
-          "url": "https://www.uspks.com/schedule/2027/music-city-grand-prix/",
+          "url": "https://www.uspks.com/schedule/2026/carolina-grand-prix/",
           "parser": "html",
           "events": 0,
-          "digest": "7d653740e71dda1440ce92d1d7e46c53af09d33bff33b7c04d73444d578a7164"
+          "digest": "787372a6e15dbc2401bfe4bf9df00575395c5b977c34a8c624541877a89e1229"
         }
       ],
       "feeds": [],
@@ -2906,15 +2972,17 @@
       "country": "USA",
       "region": "Multi",
       "attempted": 1,
-      "pages": [],
-      "feeds": [],
-      "documents": [],
-      "errors": [
+      "pages": [
         {
           "url": "https://rokcupusa.com/calendar/",
-          "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+          "parser": "html",
+          "events": 0,
+          "digest": "529e4f2e614b2700c2f1a56dea01a27a9fa5e1c8cc0947862597ea6dc0046f9c"
         }
       ],
+      "feeds": [],
+      "documents": [],
+      "errors": [],
       "remaining_links": 0
     },
     {
@@ -3036,18 +3104,22 @@
           "digest": "52a867fd3b888d5839b844ba43e47dcb6f5fe0dd04950c405c3cd5f82ca46963"
         },
         {
+          "url": "https://kartsportcanada.ca/category/schedule-update/",
+          "parser": "html",
+          "events": 0,
+          "digest": "86bf7d62a3170f02f4234f6aa799ff8ce370605d3877db7405daf9a64da219b9"
+        },
+        {
+          "url": "https://kartsportcanada.ca/2026/02/21/2026-schedule-announcement-kartstars-canada/",
+          "parser": "html",
+          "events": 0,
+          "digest": "904ab3cc9bd77c5179e9da20a60698c01d51a68d9bea7d8026a32efcc2cb2bd9"
+        },
+        {
           "url": "https://kartsportcanada.ca/kartstars-canada-event-registration-2026-round-04-late/",
           "parser": "html",
           "events": 0,
           "digest": "d76e4fe6cd705c4a37aade182141c3a8c6cd39da0508df1c5b5416fdace0ce3d"
-        },
-        {
-          "url": "http://kartsportcanada.ca/wp-content/uploads/2026/09/2026-KartStars-Round-4-NightRace-Schedule-V1.pdf",
-          "parser": "pdf-text",
-          "events": 0,
-          "pdf_pages": 2,
-          "notice": null,
-          "digest": "587b3f6e4d247ad3975c43752dbc268ee9d71459d79dd2ca2393fddc28d00dbe"
         },
         {
           "url": "http://kartsportcanada.ca/wp-content/uploads/2026/09/2026-KartStars-Round-4-NIght-Race-Practice-Schedule.pdf",
@@ -3056,26 +3128,16 @@
           "pdf_pages": 1,
           "notice": null,
           "digest": "7f13a98811e7096afe982cf81c5c267beb15d029aeb481ac0849ce7fbb88f05a"
-        },
-        {
-          "url": "https://kartsportcanada.ca/schedule-2/",
-          "parser": "html",
-          "events": 0,
-          "digest": "831aa3498f5c55c5d55e5922935a165e25d2c1e73e0ec48ed158465717691634"
         }
       ],
       "feeds": [],
       "documents": [
         "https://kartsportcanada.ca/wp-content/uploads/2026/06/KartStars-Number-Registry-2026.pdf?c0b683&c0b683",
         "http://kartsportcanada.ca/wp-content/uploads/2026/09/2026-KartStars-Round-4-NIght-Race-Practice-Schedule.pdf",
-        "http://kartsportcanada.ca/wp-content/uploads/2026/09/2026-KartStars-Round-4-NightRace-Schedule-V1.pdf",
-        "http://kartsportcanada.ca/wp-content/uploads/2026/05/2026-KartStars-Round-1-GK-RaceDay-Schedule-Final-V-26.03.pdf",
-        "http://kartsportcanada.ca/wp-content/uploads/2026/05/2026-KartStars-Round-2-Practice-Schedule.pdf",
-        "http://kartsportcanada.ca/wp-content/uploads/2026/05/2026-KartStars-Round-2-MKC-RaceDay-Schedule-Final-V-26.01.pdf",
-        "http://kartsportcanada.ca/wp-content/uploads/2026/08/2026-Kartfest-Race-Schedule-V4-08.07.pdf"
+        "http://kartsportcanada.ca/wp-content/uploads/2026/09/2026-KartStars-Round-4-NightRace-Schedule-V1.pdf"
       ],
       "errors": [],
-      "remaining_links": 7
+      "remaining_links": 6
     },
     {
       "source_id": "amka-schedule",
@@ -3116,28 +3178,28 @@
           "digest": "24a72022347c3eccbe300fd522884c1c53470d8b1bc005e62a5ebb2c5de33afb"
         },
         {
-          "url": "https://www.motorsportreg.com/events/race-5-6-battle-at-beach-tech-self-declaration-gimli-motorsports-park-158468",
+          "url": "https://www.motorsportreg.com/events/test-tune-race-4-gimli-motorsports-park-manitoba-karting-association-282681",
           "parser": "html",
           "events": 0,
-          "digest": "4b3e8286163d9206576c81c24785b1f8aa009eacb84b479086fe783cdcbc189c"
+          "digest": "b3f81a160c0e03190a9c4c46af98fc5b2184953e2a372f6546d5bd0afb7aff79"
         },
         {
-          "url": "https://www.motorsportreg.com/events/test-tune-race-5-gimli-motorsports-park-manitoba-karting-association-725113",
+          "url": "https://www.motorsportreg.com/events/test-tune-race-3-gimli-motorsports-park-manitoba-karting-association-072723",
           "parser": "html",
           "events": 0,
-          "digest": "3f23c06e91084939d01ccca04cab4af2e3722c4aa6611ef4315a10ce81604689"
+          "digest": "81d373b7ee80497671fdc330b7083f798dcc8a2989fc5bcb87d9c6a333b737a9"
         },
         {
-          "url": "https://www.motorsportreg.com/events/test-tune-race-6-gimli-motorsports-park-manitoba-karting-association-270187",
+          "url": "https://www.motorsportreg.com/events/race-2-technical-self-declaration-gimli-motorsports-park-manitoba-karting-269379",
           "parser": "html",
           "events": 0,
-          "digest": "a4f1eaa5f343a27c451d8ee32ba3fc9cc307b3e88f32ca61582f6ad11943cc86"
+          "digest": "a94ec4820ada381ae53fe4acc456a751c44cb5b6eb36280c62c9fbcf2f49376a"
         },
         {
-          "url": "https://www.motorsportreg.com/events/race-3-technical-self-declaration-gimli-motorsports-park-manitoba-karting-859580",
+          "url": "https://www.motorsportreg.com/events/test-tune-race-2-gimli-motorsports-park-manitoba-karting-association-841544",
           "parser": "html",
           "events": 0,
-          "digest": "de33810698a2346462fca607a4e7879882434e982976b13474bf8acf514d27d0"
+          "digest": "caa49504d00687fde0945363937616a78f0212edc834ff3de46387ee2148455b"
         }
       ],
       "feeds": [],
@@ -3158,37 +3220,37 @@
           "url": "https://www.cupkarts.com/schedule/",
           "parser": "html",
           "events": 0,
-          "digest": "f955878b548d9e99a492d6da8f3e97c56df6463490ca7948200645029f4397a2"
+          "digest": "86d716ac7246c9a818b9109080f0fdb3f88a319ac65134e48d3b4439c1a64c1e"
         },
         {
-          "url": "https://www.cupkarts.com/events/2027-winter/",
+          "url": "https://www.cupkarts.com/events/2027e3/",
           "parser": "html",
           "events": 0,
-          "digest": "ab04f6d35aa83be9b52e4718f4d63dc229a6e1810f5eaad00bec396ca1a57b4c"
+          "digest": "acfc02fcd557fa0b8a645a6c4de123e90fda7c6a31e1d48357d922477e70bcbe"
         },
         {
-          "url": "https://www.cupkarts.com/events/spring2027/",
+          "url": "https://www.cupkarts.com/events/canada2027national/",
           "parser": "html",
           "events": 0,
-          "digest": "4d7fe66b698b649bf1397139725e4a774d235b24f6b23faeece6f0fb3186aa25"
+          "digest": "b0ed9f0da59d7b5f42d485f2af562123a75872c360fd7d8dfd2713a603467237"
         },
         {
-          "url": "https://www.cupkarts.com/events/2027e1/",
+          "url": "https://www.cupkarts.com/event-organizer/cup-karts-canada/",
           "parser": "html",
           "events": 0,
-          "digest": "53f5c2e72a3cd520bb9f2e0e441fb7a643f897e2e970930e6e8e6c65dd5c2c96"
+          "digest": "f752c715fb39274c24619d76f173122a6e4100f2d8cabb8b1fc8ad7cadfe2987"
         },
         {
-          "url": "https://www.cupkarts.com/event-organizer/cup-karts-east/",
+          "url": "https://www.cupkarts.com/events/2027e2/",
           "parser": "html",
           "events": 0,
-          "digest": "a6e1c226807a12a0fb8a9dda1d5ec580d1e52436e355f8156877c1a1a63c5fd2"
+          "digest": "0d991dd70d5e8b7c44597f68e8ae204deafe30f65979b82b2b69e9770b99ef01"
         }
       ],
       "feeds": [],
       "documents": [
-        "https://www.cupkarts.com/wp-content/uploads/2025/03/2025-Pre-Tech-Form.pdf",
-        "https://www.cupkarts.com/wp-content/uploads/2026/04/2026-Pre-Tech-CKCD-v0.pdf"
+        "https://www.cupkarts.com/wp-content/uploads/2026/04/2026-Pre-Tech-CKCD-v0.pdf",
+        "https://www.cupkarts.com/wp-content/uploads/2025/03/2025-Pre-Tech-Form.pdf"
       ],
       "errors": [],
       "remaining_links": 14
@@ -3206,13 +3268,19 @@
           "url": "https://www.cupkarts.com/news/",
           "parser": "html",
           "events": 0,
-          "digest": "f11a9bde3e05e4b8111feab61e74d715be87920c5107764d09bbabb25aff746e"
+          "digest": "adbe72ddb1a8b85af2a7345c93516b94990b805a58513c17861543f4d43e3239"
+        },
+        {
+          "url": "https://www.cupkarts.com/ckna-news/cknas-2027-east-schedule/",
+          "parser": "html",
+          "events": 0,
+          "digest": "459916565f95879f3cf56501736eabf3d4682e8b5ccc1156aae363c6e08b9998"
         },
         {
           "url": "https://www.cupkarts.com/schedule/",
           "parser": "html",
           "events": 0,
-          "digest": "f955878b548d9e99a492d6da8f3e97c56df6463490ca7948200645029f4397a2"
+          "digest": "86d716ac7246c9a818b9109080f0fdb3f88a319ac65134e48d3b4439c1a64c1e"
         },
         {
           "url": "https://www.cupkarts.com/ckna-news/gn9-presenting-sponsors/",
@@ -3221,22 +3289,16 @@
           "digest": "908cd576f05d042427a102275ba3f49f2c72995ee876da2c0e5a804743eb3559"
         },
         {
-          "url": "https://www.cupkarts.com/events/2027-winter/",
+          "url": "https://www.cupkarts.com/events/2027e3/",
           "parser": "html",
           "events": 0,
-          "digest": "ab04f6d35aa83be9b52e4718f4d63dc229a6e1810f5eaad00bec396ca1a57b4c"
-        },
-        {
-          "url": "https://www.cupkarts.com/events/spring2027/",
-          "parser": "html",
-          "events": 0,
-          "digest": "4d7fe66b698b649bf1397139725e4a774d235b24f6b23faeece6f0fb3186aa25"
+          "digest": "acfc02fcd557fa0b8a645a6c4de123e90fda7c6a31e1d48357d922477e70bcbe"
         }
       ],
       "feeds": [],
       "documents": [
-        "https://www.cupkarts.com/wp-content/uploads/2025/03/2025-Pre-Tech-Form.pdf",
-        "https://www.cupkarts.com/wp-content/uploads/2026/04/2026-Pre-Tech-CKCD-v0.pdf"
+        "https://www.cupkarts.com/wp-content/uploads/2026/04/2026-Pre-Tech-CKCD-v0.pdf",
+        "https://www.cupkarts.com/wp-content/uploads/2025/03/2025-Pre-Tech-Form.pdf"
       ],
       "errors": [],
       "remaining_links": 15
@@ -3257,12 +3319,12 @@
           "digest": "831aa3498f5c55c5d55e5922935a165e25d2c1e73e0ec48ed158465717691634"
         },
         {
-          "url": "http://kartsportcanada.ca/wp-content/uploads/2026/09/2026-KartStars-Round-4-NightRace-Schedule-V1.pdf",
+          "url": "http://kartsportcanada.ca/wp-content/uploads/2026/08/2026-Kartfest-Race-Schedule-V4-08.07.pdf",
           "parser": "pdf-text",
           "events": 0,
-          "pdf_pages": 2,
+          "pdf_pages": 3,
           "notice": null,
-          "digest": "587b3f6e4d247ad3975c43752dbc268ee9d71459d79dd2ca2393fddc28d00dbe"
+          "digest": "a7b85cc2990d3e824f9f4a4b84bf9842a295fe3103f243338a01ba2448819659"
         },
         {
           "url": "http://kartsportcanada.ca/wp-content/uploads/2026/05/2026-KartStars-Round-2-Practice-Schedule.pdf",
@@ -3442,25 +3504,18 @@
           "url": "https://ovrp.net/calendar/list/",
           "parser": "html",
           "events": 0,
-          "digest": "f1e6ee795c30cd1b63050ccd8338c06ae0dec996b6d85b59186b55cb13dcf141"
+          "digest": "22a8ce66328edfe8837507f3792f17f920a2a330f8ecb155858a07701617ba51"
         },
         {
-          "url": "https://ovrp.net/calendar/list/?eventDisplay=past",
+          "url": "https://ovrp.net/calendar",
           "parser": "html",
           "events": 0,
-          "digest": "cfe6d403b90242b59cfdd453ecbe5484e0d3a79339ae0a3c5c31a9b7bb12c240"
-        },
-        {
-          "url": "https://ovrp.net/calendar/list/?eventDisplay=past&ical=1",
-          "parser": "ics",
-          "events": 0,
-          "digest": "28bdd7e63527d66743192863bae04ee4602b2e5166cb72e4175d2aac466519d2"
+          "digest": "1a2ed562aa8c103840ab78598b6c81f2485492e8feee77e3196eb54be48130ea"
         }
       ],
       "feeds": [
         "https://ovrp.net/calendar/?ical=1",
-        "https://ovrp.net/calendar/list/?ical=1",
-        "https://ovrp.net/calendar/list/?eventDisplay=past&ical=1"
+        "https://ovrp.net/calendar/list/?ical=1"
       ],
       "documents": [],
       "errors": [
@@ -3471,9 +3526,13 @@
         {
           "url": "https://ovrp.net/calendar/list/?ical=1",
           "error": "ValueError: Page contains too little usable text"
+        },
+        {
+          "url": "https://ovrp.net/calendar/list/?outlook-ical=1",
+          "error": "ValueError: Page contains too little usable text"
         }
       ],
-      "remaining_links": 32
+      "remaining_links": 13
     },
     {
       "source_id": "fia-mexico",
@@ -3639,7 +3698,7 @@
           "url": "https://www.ntkarters.com/calendar/g-8-7h9l9il8hh2kand0npb6vgg90s_202610241800.raw",
           "parser": "ics",
           "events": 0,
-          "digest": "3cd4649fe539dc9c385cd9c5e1caa6a11f19533cf207ecfcf6bf6e8ee4698320"
+          "digest": "033f0207a0b979229fd18a2ce5d5c63d4c2b0ad4629a77770725c6a00dbc298f"
         }
       ],
       "feeds": [],
@@ -3663,28 +3722,28 @@
           "digest": "c44bdd3991ed292b9ddf861fd58749a7e4554d5971d976299005ddfafda417cd"
         },
         {
-          "url": "https://www.portlandkarting.com/events/january-member-meeting-9as3c-7e674-7k32a-khnlj-gtcbf-w4bm3?format=ical",
+          "url": "https://www.portlandkarting.com/events/oskcs-5-as3cn?format=ical",
           "parser": "ics",
           "events": 0,
-          "digest": "2805ca85ca06a0b5f14329732bbd6800a16270ecb58a64affb6c43699dbcb64c"
+          "digest": "e8803af04444eb2845ba8bbe0b9fd9d040200d2c461aae4068bce8be867fd2a4"
         },
         {
-          "url": "https://www.portlandkarting.com/events/brew-and-bbq-yhrwe?format=ical",
+          "url": "https://www.portlandkarting.com/events/oskcs-5-as3cn-gwmzm?format=ical",
           "parser": "ics",
           "events": 0,
-          "digest": "6b8b859161b00667a75de8f8633ffd0096efa8b7bdb6074fea6a804d7df72559"
+          "digest": "b30669e4f138e9f8156e05d7a75e163a7a2895d445f94031d3bf412d8bcf0ee2"
         },
         {
-          "url": "https://www.portlandkarting.com/events/oregon-lightweight-moto-round-3?format=ical",
+          "url": "https://www.portlandkarting.com/events/january-member-meeting-9as3c-7e674-7k32a-khnlj-gtcbf?format=ical",
           "parser": "ics",
           "events": 0,
-          "digest": "2ac7c0b8c34b0da9e33e2f9b7ac64780a2876ffc0aca22d0d4b2585e8241c93e"
+          "digest": "f633f0bdc2d503a5de2a64d95d27e0d5f7c3f82363e76f2ef9b5012bfdbd7309"
         },
         {
-          "url": "https://www.portlandkarting.com/events/january-member-meeting-9as3c-7e674-7k32a-khnlj-gtcbf-w4bm3-kelk7-a5zr8-mzr2h?format=ical",
+          "url": "https://www.portlandkarting.com/events/oskcs-race-3-parc-3ce89-dazz9-cd55b?format=ical",
           "parser": "ics",
           "events": 0,
-          "digest": "a44352cbf45acea684f903157eac6e5956febe7c988754c414f90ec51f070153"
+          "digest": "1137ec6bdfb53fe0c3cc81416072cb1b915818caf83e982250586d12bda6fd86"
         }
       ],
       "feeds": [
@@ -3736,7 +3795,7 @@
           "url": "https://www.tri-ckarters.org/",
           "parser": "html",
           "events": 2,
-          "digest": "6f6e46135b5694971bd74d53f0bda967a8e8ca27fadb059c319d77b01da22c54"
+          "digest": "dfd42458443a76022dd4374ece91541ddb3e562175be21499a0ef33919409a1a"
         }
       ],
       "feeds": [],
@@ -3793,31 +3852,31 @@
           "url": "https://musiccitykartplex.com/series",
           "parser": "html",
           "events": 0,
-          "digest": "e83dd78c070f0c433a648c48d4e6ee05bdaf1e9f1485b8f89628a2405eede915"
+          "digest": "38a6a761a88fd4cd9f601ba44b52a556c3c1616e752af6cdc484afaffe2050d3"
         },
         {
-          "url": "https://musiccitykartplex.com/calendar?day=2026-12-09",
+          "url": "https://musiccitykartplex.com/group-events",
           "parser": "html",
           "events": 0,
-          "digest": "6e833ecdc8b8d1b956900b43f1e54c3cf056bada273fb782dea3dfddbeeac7fe"
+          "digest": "70a09b01c0f6727a9f6585ecf846f3fb6efaa460aeefcf8c57c2a7b8a349d886"
         },
         {
-          "url": "https://musiccitykartplex.com/events/next-gen-karting-academy",
+          "url": "https://musiccitykartplex.com/series/schedule",
           "parser": "html",
           "events": 0,
-          "digest": "1629e851e09d9fa71cc6d3a7e6562481d200475be09572eab28634bec846887b"
+          "digest": "5d9374117bec3bf34ea92f0ae9e0bac3668cf91708b74b2c6cf0823d50f58e18"
         },
         {
-          "url": "https://musiccitykartplex.com/calendar",
+          "url": "https://musiccitykartplex.com/events/sim",
           "parser": "html",
           "events": 0,
-          "digest": "6e833ecdc8b8d1b956900b43f1e54c3cf056bada273fb782dea3dfddbeeac7fe"
+          "digest": "05716b85f97c44e53d8c792699fd554f0443fd564270ad475691df811541e1e3"
         },
         {
-          "url": "https://musiccitykartplex.com/faq",
+          "url": "https://musiccitykartplex.com/events",
           "parser": "html",
           "events": 0,
-          "digest": "8814f3c21939757d97520f7e1313afcbbdbe6168fb1f11ed87a871570ace70f8"
+          "digest": "3a32aa54f9dbae5a36255f74759e1e51e438c25547977e5f41e5da0363127f4b"
         }
       ],
       "feeds": [],
@@ -3825,7 +3884,7 @@
         "https://musiccitykartplex.com/rnr-2026-rule-supplement.pdf"
       ],
       "errors": [],
-      "remaining_links": 54
+      "remaining_links": 14
     },
     {
       "source_id": "gulf-coast-races",
@@ -3840,7 +3899,7 @@
           "url": "https://www.racekarts.com/index.php?option=com_dpcalendar&task=ical.download&id=39",
           "parser": "ics",
           "events": 1,
-          "digest": "27eeebde49c9bfb1bdc04d1fdb4f287c785beb4b17404d78d7cbf31b4d1667d2"
+          "digest": "ec0a570554e78a5a9a66326e806861392ccc25a0ea8fa0498c121ac9b769d142"
         }
       ],
       "feeds": [],
@@ -3975,29 +4034,25 @@
           "digest": "c6d26f08544c86f211251ba224dea8dc9642fa239459dccd4c58ef6453335fc3"
         },
         {
-          "url": "https://www.sandyhookspeedway.com/schedule2.html",
+          "url": "https://www.sandyhookspeedway.com/kd-event-reg.html",
           "parser": "html",
           "events": 0,
-          "digest": "2c7f79bced4fde1f985a0c996562717d80de9ac1331d705165a8fc2850000e2f"
+          "digest": "77347fccd178fc8e01bf410a24d4395649f6ca95d6dce3ea61434d52d7c71795"
         },
         {
-          "url": "https://www.sandyhookspeedway.com/uploads/2/5/0/1/25011543/2026_race_day_schedule_saturday_only.pdf",
-          "parser": "pdf-text",
+          "url": "https://www.sandyhookspeedway.com/schedule.html",
+          "parser": "html",
           "events": 0,
-          "pdf_pages": 1,
-          "notice": null,
-          "digest": "9ce8bbd4556c7287256fbec3aa9d999384518ba316e7337cf9139d9be0d78b59"
+          "digest": "c9006946525e0b6a4bd965103c1cb0073e92b4400274973149c6ec0c49694ef0"
         }
       ],
       "feeds": [],
       "documents": [
         "https://www.sandyhookspeedway.com/uploads/2/5/0/1/25011543/2026_shs_kart_schedule.pdf",
-        "https://www.sandyhookspeedway.com/uploads/2/5/0/1/25011543/2026_shs_kart_schedule_1.pdf",
-        "https://www.sandyhookspeedway.com/uploads/2/5/0/1/25011543/2026_race_day_schedule_saturday_only.pdf",
-        "https://www.sandyhookspeedway.com/uploads/2/5/0/1/25011543/race_day_schedule_sunday_only.pdf"
+        "https://www.sandyhookspeedway.com/uploads/2/5/0/1/25011543/2026_shs_kart_schedule_1.pdf"
       ],
       "errors": [],
-      "remaining_links": 8
+      "remaining_links": 6
     },
     {
       "source_id": "amr-kart-challenge",
@@ -4121,16 +4176,16 @@
           "digest": "f641d95113f845d8be3fb4ce168d477a5e37168b8f1f700cc6d21aa5ae52e728"
         },
         {
-          "url": "https://www.lrkartingclub.com/2026-season-schedule/race-4-and-5-august-8-9",
+          "url": "https://www.lrkartingclub.com/2026-season-schedule/race-2-may-30-31",
           "parser": "html",
           "events": 0,
-          "digest": "7dfe3254c9dcfece3637a330ebd142d66a5688d15a46c0e6b794a75cd69ec5cc"
+          "digest": "fef32a537a299bf650c9825b515cf3dbc370b9cc278101ca87bef42db7e9a2a2"
         },
         {
-          "url": "https://www.lrkartingclub.com/2026-season-schedule/race-3-june-13-14",
+          "url": "https://www.lrkartingclub.com/2026-season-schedule/race-1-april-25-26",
           "parser": "html",
           "events": 0,
-          "digest": "42771c1441d15e1b24ad4edf3ab89d95dd1664e3178ce3f18cd4ab390e59bb3e"
+          "digest": "859c0eafb290843a01fdcc936aa500c87b80da2478da2db57949f339b066a6a0"
         },
         {
           "url": "https://www.lrkartingclub.com/2026-season-schedule/yearly-speedwaiver-all-racers-must-complete",
@@ -4228,24 +4283,22 @@
           "digest": "4f161dce0731fbf4eb4878a45ce91026b5d6b4c8f0693f4439ed47ba6a868f91"
         },
         {
-          "url": "https://quakercitymotorsportspark.com/group-events/",
+          "url": "https://quakercitymotorsportspark.com/wp-json/tribe/events/v1/",
           "parser": "html",
           "events": 0,
-          "digest": "1ae897e189f20b6d13d557f9080d549ee1bf9eaa6e9c3a71c194bc1cc6b98258"
+          "digest": "e995de3c8797908f916a49606041e32a4780ad6100c9f9b19daa76d05f3a2165"
         },
         {
-          "url": "https://quakercitymotorsportspark.com/drag-racing-points/",
+          "url": "https://quakercitymotorsportspark.com/coming-soon/",
           "parser": "html",
           "events": 0,
-          "digest": "29117af3dd565f2a9d78a9393aa13bd7ac934fb325c179f5dc2f419873be7cf5"
+          "digest": "250103776efb42f5a30b63bbd3f1065955f0cf0cbf4a62131a70a823178c0201"
         },
         {
-          "url": "https://quakercitymotorsportspark.com/wp-content/uploads/2025/05/2025-Entry-and-Payout.pdf",
-          "parser": "pdf-text",
+          "url": "https://quakercitymotorsportspark.com/index-racing-points/",
+          "parser": "html",
           "events": 0,
-          "pdf_pages": 3,
-          "notice": null,
-          "digest": "7245e3a278cef459b8f466f8ee3e8ee4f155908db78aebe5750b2bb13405ea99"
+          "digest": "d52aa22fb7415f13e15567d45f7b6d107a246b8e65f8625010b7784ca415b134"
         }
       ],
       "feeds": [
@@ -4253,7 +4306,8 @@
       ],
       "documents": [
         "https://quakercitymotorsportspark.com/wp-content/uploads/2025/05/2025-Entry-and-Payout.pdf",
-        "https://quakercitymotorsportspark.com/wp-content/uploads/2025/05/2025-Points-Form.pdf"
+        "https://quakercitymotorsportspark.com/wp-content/uploads/2025/05/QCMP-Index-Series-2025-1.pdf",
+        "https://quakercitymotorsportspark.com/wp-content/uploads/2025/05/2025-Index-Points-Form.pdf"
       ],
       "errors": [
         {
@@ -4261,7 +4315,7 @@
           "error": "ValueError: Page contains too little usable text"
         }
       ],
-      "remaining_links": 8
+      "remaining_links": 5
     },
     {
       "source_id": "wka-daytona-circuit",
@@ -4322,7 +4376,7 @@
           "url": "https://www.superkartsusa.com/event-schedules.html",
           "parser": "html",
           "events": 18,
-          "digest": "0e533192e268aeb16815838dcf440efb787372be96ecc968866fd5df738e74bc"
+          "digest": "742b7ce1de7e9957444d60f85ee6d3fbde391486effbcc9cf8fd8d68a913e356"
         }
       ],
       "feeds": [],
@@ -4337,16 +4391,24 @@
       "trusted": true,
       "country": "USA",
       "region": "CA",
-      "attempted": 1,
-      "pages": [],
-      "feeds": [],
-      "documents": [],
-      "errors": [
+      "attempted": 2,
+      "pages": [
         {
           "url": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/",
-          "error": "HTTPError: HTTP Error 500: Internal Server Error"
+          "parser": "html",
+          "events": 7,
+          "digest": "d556c564c37a32db19b14f6ccdd9053b86baeffb9161fbbde9dd4d96185e2c67"
+        },
+        {
+          "url": "https://rokcupusa.com/calendar/",
+          "parser": "html",
+          "events": 0,
+          "digest": "529e4f2e614b2700c2f1a56dea01a27a9fa5e1c8cc0947862597ea6dc0046f9c"
         }
       ],
+      "feeds": [],
+      "documents": [],
+      "errors": [],
       "remaining_links": 0
     },
     {
@@ -4458,34 +4520,34 @@
           "digest": "458cbaaf57569c9f32b39c92c1333ed77055fcbbd12bc0e0efddc77d16ee1415"
         },
         {
-          "url": "https://www.motorsportreg.com/events/canada-east-kartsport-champlain-mp-karting-trois-rivieres-695338",
+          "url": "https://www.motorsportreg.com/events/canada-east-kartsport-champlain-mp-lombardy-raceway-karting-139012",
           "parser": "html",
           "events": 0,
-          "digest": "8d018aeaa1a563023adf585a1a763ad8ffb74c70ffe4bde3470590615978c42a"
+          "digest": "1069a1f5e4401a1a281d87529b83d60899e9da68cb9e76aae3f6a4bcdf20580a"
         },
         {
-          "url": "https://www.motorsportreg.com/index.cfm/event/public.privacy",
+          "url": "https://www.motorsportreg.com/index.cfm/event/public.terms",
           "parser": "html",
           "events": 0,
-          "digest": "fdb9af75599707d4c1388e686c67cfb50a07fec14a6afb39b75117aa25ad53f6"
+          "digest": "d41235123dc417934ca26a7a91b4c90e777d2680d85f52c4402835ee64159996"
         },
         {
-          "url": "https://www.motorsportreg.com/index.cfm/event/event-management",
+          "url": "https://www.motorsportreg.com/events/canada-east-kartsport-champlain-mp-kart-sport-karting-123392",
           "parser": "html",
           "events": 0,
-          "digest": "4b84bead001e69b1ad25c019650c4fea7af653ff9762e4c99c9fd1e177df1ead"
+          "digest": "59f69ee8f5b4f32ff5685333922114f726f5f0f9a24b0e49e029cf2207e0db2a"
         },
         {
-          "url": "https://www.motorsportreg.com/calendar/?zip=e1h1z1&radius=180",
+          "url": "https://www.motorsportreg.com/events/canada-east-kartsport-champlain-mp-coast-karting-040662",
           "parser": "html",
           "events": 0,
-          "digest": "22787f6b41d33498796431731b042b5705329f7665d5126075a1f64ae445937e"
+          "digest": "aa98f8e8fe8923cdef059d7ad7089cdecf092b9c442575a311a47612069c2dd1"
         }
       ],
       "feeds": [],
       "documents": [],
       "errors": [],
-      "remaining_links": 10
+      "remaining_links": 11
     },
     {
       "source_id": "sudbury-official",
@@ -4550,28 +4612,36 @@
           "digest": "8f33cb9e09c9ca675e2694dad1213375e3ae502f55638189de550585f164e41b"
         },
         {
-          "url": "https://rmcontario.com/wp-content/uploads/2026/07/Wednesday-Schedule-Round-3-2026-V1-07.01.26.pdf",
+          "url": "https://rmcontario.com/wp-content/uploads/2026/07/Friday-Schedule-Round-3-2026-V1-07.01.26.pdf",
           "parser": "pdf-text",
           "events": 0,
           "pdf_pages": 1,
           "notice": null,
-          "digest": "fa44bbec5c37228395dfb46663125bd9c92e8c319e3af0ec7c0c7ff60db08e64"
+          "digest": "3038f1bbcc1e0dfb8c5d90fad0e2a2aa7ab6f414e976e19e13e22630acabe970"
         },
         {
-          "url": "https://rmcontario.com/wp-content/uploads/2026/07/Thursday-Schedule-Round-3-2026-V1-07.01.26.pdf",
+          "url": "https://rmcontario.com/wp-content/uploads/2026/07/2026-RMC-ONT-R3-V1-BSR-B-01.07.26.pdf",
           "parser": "pdf-text",
           "events": 0,
-          "pdf_pages": 1,
+          "pdf_pages": 2,
           "notice": null,
-          "digest": "b72460244ed2e48c8d934999b1a4b5e0ed209bcd77e80e0f1616835bf5058183"
+          "digest": "a0388c6e95bff39c1939fc5edf8b99a87bd2a42f645b1d60f6554b07b6aaaf1c"
         },
         {
-          "url": "https://rmcontario.com/wp-content/uploads/2026/05/Friday-Schedule-Round-1-2026.pdf",
+          "url": "https://rmcontario.com/wp-content/uploads/2026/05/2026-RMC-ONT-R1-V1-BSR-B-05.12.26.pdf",
+          "parser": "pdf-text",
+          "events": 0,
+          "pdf_pages": 2,
+          "notice": null,
+          "digest": "8c4660770373d0771a0f8ee699d7b03c54cb37ea7226ca8514f250c1c7cf90cb"
+        },
+        {
+          "url": "https://rmcontario.com/wp-content/uploads/2026/06/Thursday-Schedule-Round-2-2026-MKC-EDIT.pdf",
           "parser": "pdf-text",
           "events": 0,
           "pdf_pages": 1,
           "notice": null,
-          "digest": "7b996bc96929054f78c3563cd82b6921ea7f1c2bad53a181b3b8f8190c12135a"
+          "digest": "4dc03848bc4b913312d8ac47be87aa2ff55fec71410231e465b82a534b235f79"
         }
       ],
       "feeds": [
@@ -4589,12 +4659,7 @@
         "https://rmcontario.com/wp-content/uploads/2026/07/Friday-Schedule-Round-3-2026-V1-07.01.26.pdf",
         "https://rmcontario.com/wp-content/uploads/2026/07/2026-RMC-ONT-R3-V1-BSR-B-01.07.26.pdf"
       ],
-      "errors": [
-        {
-          "url": "https://rmcontario.com/schedule/?ical=1",
-          "error": "ValueError: Page contains too little usable text"
-        }
-      ],
+      "errors": [],
       "remaining_links": 8
     },
     {
@@ -4613,28 +4678,36 @@
           "digest": "24b1330a84ef726931029078a0b16f49a0f7723a3e173e436eacfdd926df99d7"
         },
         {
-          "url": "https://bscontario.com/wp-content/uploads/2026/07/2026-Kartfest-Thurds-Schedule-.pdf",
+          "url": "https://bscontario.com/wp-content/uploads/2026/07/Wednesday-Schedule-Round-3-2026-V1-07.01.26.pdf",
           "parser": "pdf-text",
           "events": 0,
           "pdf_pages": 1,
           "notice": null,
-          "digest": "0738b725b61da0b8149b494b688156c99c513dfd94a85c1002b80a7fa5e085de"
+          "digest": "fa44bbec5c37228395dfb46663125bd9c92e8c319e3af0ec7c0c7ff60db08e64"
         },
         {
-          "url": "https://bscontario.com/wp-content/uploads/2026/07/2026-Kartfest-Race-Schedule-V3-07.15.26.pdf",
-          "parser": "pdf-text",
-          "events": 0,
-          "pdf_pages": 3,
-          "notice": null,
-          "digest": "6f154fc6dca81f06cd22ad2778e6fc53e3aea7138f1898154e571d04cc6db446"
-        },
-        {
-          "url": "https://bscontario.com/wp-content/uploads/2026/06/Thursday-Schedule-Round-2-2026-MKC-EDIT.pdf",
+          "url": "https://bscontario.com/wp-content/uploads/2026/07/Thursday-Schedule-Round-3-2026-V1-07.01.26.pdf",
           "parser": "pdf-text",
           "events": 0,
           "pdf_pages": 1,
           "notice": null,
-          "digest": "4dc03848bc4b913312d8ac47be87aa2ff55fec71410231e465b82a534b235f79"
+          "digest": "b72460244ed2e48c8d934999b1a4b5e0ed209bcd77e80e0f1616835bf5058183"
+        },
+        {
+          "url": "https://bscontario.com/wp-content/uploads/2026/06/Friday-Schedule-Round-2-2026-MKC-EDIT.pdf",
+          "parser": "pdf-text",
+          "events": 0,
+          "pdf_pages": 1,
+          "notice": null,
+          "digest": "f2911bd7c67e680972173bb87c06d37a67c14a0437b21b44a22c5d46b8577800"
+        },
+        {
+          "url": "https://bscontario.com/wp-content/uploads/2026/06/2026-RMC-ONT-R2-V2-BSR-B-06.07.26-MKC-Edit.pdf",
+          "parser": "pdf-text",
+          "events": 0,
+          "pdf_pages": 2,
+          "notice": null,
+          "digest": "a606236c3eab7d23679f701092589fba4b4c2934362aa788ba9485bcb968a7d5"
         }
       ],
       "feeds": [
@@ -4652,12 +4725,7 @@
         "https://bscontario.com/wp-content/uploads/2026/07/2026-Kartfest-Thurds-Schedule-.pdf",
         "https://bscontario.com/wp-content/uploads/2026/07/2026-Kartfest-Race-Schedule-V3-07.15.26.pdf"
       ],
-      "errors": [
-        {
-          "url": "https://bscontario.com/events/?ical=1",
-          "error": "ValueError: Page contains too little usable text"
-        }
-      ],
+      "errors": [],
       "remaining_links": 11
     },
     {
@@ -4673,13 +4741,13 @@
           "url": "https://www.lecircuitquyon.com/",
           "parser": "html",
           "events": 0,
-          "digest": "f602454069253a7fc4034b476f0e036fc2606aadaa78610082d0a76bb1cddd84"
+          "digest": "797de5fec6d3744e7932f510e28ea1ab924404036c8baaa2e3c96c2168fb4b1e"
         },
         {
           "url": "https://www.lecircuitquyon.com/corporate-group-events/",
           "parser": "html",
           "events": 0,
-          "digest": "32cae16a82df17d5f2a1af5a20cde31cca34af2a14a5d8748b4bfd89873e3a1c"
+          "digest": "e7df20bb63703bd5490ca83f508c33c77ec5887d22d258ed5ae858aa28d6845a"
         }
       ],
       "feeds": [],
@@ -4836,10 +4904,10 @@
           "digest": "37f1a5892f4c360dcd9eba137236a51953c9004dfc7bac5ed1fc4200bf386c40"
         },
         {
-          "url": "https://www.racingarkansas.com/events/office.php",
+          "url": "https://www.racingarkansas.com/league-racing/",
           "parser": "html",
           "events": 0,
-          "digest": "915e7e7d143fe1a9043adb1212cea0ec16f23b1896063af0b3a21193c0bdced1"
+          "digest": "71ce1063d7a3fb6b2031fd87b935d0a3cddc1857551d39c43efafce6e32f665c"
         },
         {
           "url": "https://www.racingarkansas.com/gallery/",
@@ -5085,34 +5153,34 @@
           "url": "https://carolinamotorsportspark.com/events/?ical=1",
           "parser": "ics",
           "events": 0,
-          "digest": "df2f5b545dc3c3d021e957e54c545132a95825ba42216f132f44139ca8320a24"
+          "digest": "f3280418385606e20984116d028ffe8df5c4d5a878fab637dcf3777db84a5286"
         },
         {
-          "url": "https://carolinamotorsportspark.com/event/rental-karting-6/",
+          "url": "https://carolinamotorsportspark.com/event/rental-karting-7/",
           "parser": "html",
           "events": 0,
-          "digest": "50469e2d6ed24ff8508b6e0ac2251ddccfe450c64befbc0ee52d31e79c8b1b5f"
+          "digest": "311faf06b9fdd2d33d59bfbb2f8adb8bf373176b4d823771c5d834472ceb54da"
         },
         {
-          "url": "https://carolinamotorsportspark.com/event/kart-owner-practice-86/",
+          "url": "https://carolinamotorsportspark.com/motorcycle-events/",
           "parser": "html",
           "events": 0,
-          "digest": "a3d071deefc909723324039f1ea9412bbab1ccf29b21598286c4ac317644f32b"
+          "digest": "3e53a90c492ca2bdbdc71aafd8c202d96d695e3d6c55f983e1691cd337232660"
         },
         {
-          "url": "https://carolinamotorsportspark.com/kart-track-calendar/",
-          "parser": "html",
+          "url": "https://carolinamotorsportspark.com/events/list/?shortcode=1ef2788c&ical=1",
+          "parser": "ics",
           "events": 0,
-          "digest": "003f31cd194706c2755ac87787e0361a58d4d826c9b767106abd6375dbe69331"
+          "digest": "8959cf9e2a22ef5c1c2f79c9b910f34923183df04508e686f3fd1be3ab31fef8"
         }
       ],
       "feeds": [
         "https://carolinamotorsportspark.com/events/?ical=1",
-        "https://carolinamotorsportspark.com/events/list/?shortcode=44e859a4&ical=1"
+        "https://carolinamotorsportspark.com/events/list/?shortcode=1ef2788c&ical=1"
       ],
       "documents": [],
       "errors": [],
-      "remaining_links": 30
+      "remaining_links": 26
     },
     {
       "source_id": "utah-karting-championship",
@@ -5211,36 +5279,36 @@
           "digest": "5fcbb7b2bb7a20ed976436dc731530432f0b0c81afa7bee0b576d2ce79e4d2a4"
         },
         {
-          "url": "https://trackhousemotorplex.com/wp-content/uploads/2026/11/2026-RD-11-and-12-Saturday-2.pdf",
+          "url": "https://trackhousemotorplex.com/wp-content/uploads/2026/11/2026-RD-11-and-12-Sunday.pdf",
           "parser": "pdf-text",
           "events": 0,
           "pdf_pages": 2,
           "notice": null,
-          "digest": "36397b54801a3dafcb5d138e2e846bc43e1076d10ff833b7c1b9a9942e05cf92"
+          "digest": "563a364ff5b7b85317c2c95dd41852ab46653bdd4ad8aafc59381c2957a792bb"
         },
         {
-          "url": "https://trackhousemotorplex.com/wp-content/uploads/2026/06/2026-Round-56-Sunday-July-19.pdf",
-          "parser": "pdf-text",
-          "events": 0,
-          "pdf_pages": 2,
-          "notice": null,
-          "digest": "5c16381c04c649e919c87cf9fbf7b889fb6844dd7dd72b89689a36e90fedb192"
-        },
-        {
-          "url": "https://trackhousemotorplex.com/wp-content/uploads/2026/08/2026-KC-FRIDAY-PRACTICE-SCHEDULE.pdf",
+          "url": "https://trackhousemotorplex.com/wp-content/uploads/2026/01/2026-KC-FRIDAY-PRACTICE-SCHEDULE.pdf",
           "parser": "pdf-text",
           "events": 0,
           "pdf_pages": 1,
           "notice": null,
-          "digest": "94d0c73f5c8be24da26ed8b0bd4ccf755ce3de395a8aa79cf13a919b99ca31db"
+          "digest": "550378498e2e732d9c2ed9ee97ce12cc6d797f4c03b370eb18f4d79cda69450d"
         },
         {
-          "url": "https://trackhousemotorplex.com/wp-content/uploads/2026/08/2026-Round-7-.pdf",
+          "url": "https://trackhousemotorplex.com/wp-content/uploads/2026/02/2026-Round-1-revised.pdf",
           "parser": "pdf-text",
           "events": 0,
           "pdf_pages": 4,
           "notice": null,
-          "digest": "cab50ab158a44c916c4eb96b6a3f94aa1df2ce2397ccdbe0d5f8c6fe4d2453f0"
+          "digest": "a4c33da3ff713d9f3669b8adeb0defa73c206d573158b7d7d3fbbb5da9028c15"
+        },
+        {
+          "url": "https://trackhousemotorplex.com/wp-content/uploads/2026/02/2026-Round-23-Saturday-March-14-.pdf",
+          "parser": "pdf-text",
+          "events": 0,
+          "pdf_pages": 2,
+          "notice": null,
+          "digest": "ce93db02f461d0a8b019d55ac78df08bb82cf89c429c6522deb2bef9c293f1c8"
         }
       ],
       "feeds": [],
@@ -5286,12 +5354,12 @@
           "digest": "e0fbbd58ac4590bf3c886c5c30500345ca8c4922c353700a2edf407ab9759d84"
         },
         {
-          "url": "https://newcastlemotorsportspark.com/hubfs/files/2026_kra_race_day_schedule_prefinal.pdf?hsLang=en",
+          "url": "https://newcastlemotorsportspark.com/hubfs/26_Schedule_Rotation_night_race.pdf?hsLang=en",
           "parser": "pdf-text",
           "events": 0,
           "pdf_pages": 2,
           "notice": null,
-          "digest": "14e5efa9e42ae4275426c67e9008f484e283a77ae9d85b3081bda89493d8bc63"
+          "digest": "48d2ef79b83dbfaa23576a752e9eb0df9c7ce4ebb57ce8d69a99b3fe3a2dce9a"
         },
         {
           "url": "https://newcastlemotorsportspark.com/hubfs/2026-NCMP-Schedule.pdf?hsLang=en",
@@ -5398,22 +5466,22 @@
           "digest": "3256ce8ef4e84ac3fccc370a9059bd7b54003f4edabf0bbfd9092f886c1e4d74"
         },
         {
-          "url": "https://racemph.com/events/category/rent-our-track/",
+          "url": "https://racemph.com/grudge-drag-racing/",
           "parser": "html",
           "events": 0,
-          "digest": "c3a99d95c8c7164739cd2ee02ac6e54679699edae653a193bc4e8ea3a9989c95"
+          "digest": "84f42b139cdcfd660527801434a2fd3f6541bd3ba85775ee267230807430a9c9"
         },
         {
-          "url": "https://racemph.com/special-events/",
+          "url": "https://racemph.com/wp-json/tribe/events/v1/",
           "parser": "html",
           "events": 0,
-          "digest": "7c969ca0183e093d9ff0c0049536dd0ba09d9028638cafc51bc436a27b5923b8"
+          "digest": "325e897154b8250d0d7fcc35b67c872c5fe4148eef9fcdd3d6e40bddf0984867"
         },
         {
-          "url": "https://racemph.com/fast-fords-mustang-roundup/",
+          "url": "https://racemph.com/events/",
           "parser": "html",
           "events": 0,
-          "digest": "2a395ffce2a1c9f4da8dd7cb56af4b8427a7b5c3517f1bf7389d356effae3d70"
+          "digest": "ed8154359969c2f27fab1f8635525b2f5afffbc3636b40b83d6cb31756675cef"
         }
       ],
       "feeds": [
@@ -5425,10 +5493,12 @@
         "https://racemph.com/wp-content/uploads/2026/07/Ignite_Karting_Nebraska_Race_Series_Rules_4-2-26.pdf",
         "https://racemph.com/wp-content/uploads/2025/10/FINAL_2025-Ignite-Karting-Neb-POINTS-STANDINGS.pdf",
         "https://racemph.com/wp-content/uploads/2022/02/WKA-Waiver-Adult-for-MotorsportReg-2021.pdf",
-        "https://racemph.com/wp-content/uploads/2022/02/WKA-Parental-Consent-Minor-Waiver-MotorsportReg-2021.pdf"
+        "https://racemph.com/wp-content/uploads/2022/02/WKA-Parental-Consent-Minor-Waiver-MotorsportReg-2021.pdf",
+        "https://racemph.com/wp-content/uploads/2026/06/MPH_Grudge_Drag_Rules_2026.pdf",
+        "https://racemph.com/wp-content/uploads/2022/03/Drag-Tech-Sheet-Handout-2022.pdf"
       ],
       "errors": [],
-      "remaining_links": 18
+      "remaining_links": 20
     },
     {
       "source_id": "61-kartway-iowa",
@@ -5473,10 +5543,10 @@
           "digest": "e169ecb22ec4f725d71e97f75b2e3d394901d6dd199373696cdb8ea8d8fec7c3"
         },
         {
-          "url": "https://orevillekartclub.org/racing-canceled-for-sunday-sept-13-due-to-weather/",
+          "url": "https://orevillekartclub.org/racing-canceled-for-sunday-august-16-due-to-rain/",
           "parser": "html",
           "events": 0,
-          "digest": "a93dc1cdd7ea0ae51d3e187ff839bc67923bebd3f367c5a7fad99b218fbe12df"
+          "digest": "d55767098a2640665e8260dbfc0ab305cebebd0a9d873c6114e75b2484d2e44c"
         },
         {
           "url": "https://orevillekartclub.org/schedule/",
@@ -5539,34 +5609,34 @@
           "digest": "29b2646c43e6eee3328e0e9f3400271032df9a09b7fbc615abd10e44ffd48cbe"
         },
         {
-          "url": "https://www.motorsportreg.com/events/kcka-race-6-full-track-cw-liberty-sprint-kansas-city-karting-association-794006",
+          "url": "https://www.motorsportreg.com/events/kcka-race-4-full-track-ccw-liberty-sprint-kansas-city-karting-association-704292",
           "parser": "html",
           "events": 0,
-          "digest": "1a57bc9ecf45ea893590c40dbb5fbdf751b7d934f07beee92020bc456066d398"
+          "digest": "e5cf1304fc07e17366cf0f73d1fef2286ef0b840d50f357094d94155152b0bbc"
         },
         {
-          "url": "https://www.motorsportreg.com/events/kcka-race-5-full-track-ccw-liberty-cup-2-sprint-kansas-city-karting-association-595576",
+          "url": "https://www.motorsportreg.com/events/kcka-race-3-full-track-cw-liberty-sprint-kansas-city-karting-association-705187",
           "parser": "html",
           "events": 0,
-          "digest": "7a3250d3d445509fe750c9f1950961082e6270246857daa456ce722a995ef00d"
+          "digest": "a2c17e1d11959b236fd64042842f1b9d9da7723ef4eb2d79769bf86793f080ea"
         },
         {
-          "url": "https://www.motorsportreg.com/index.cfm/event/public.privacy",
+          "url": "https://www.motorsportreg.com/index.cfm/event/public.terms",
           "parser": "html",
           "events": 0,
-          "digest": "fdb9af75599707d4c1388e686c67cfb50a07fec14a6afb39b75117aa25ad53f6"
+          "digest": "d41235123dc417934ca26a7a91b4c90e777d2680d85f52c4402835ee64159996"
         },
         {
-          "url": "https://www.motorsportreg.com/index.cfm/event/event-management",
+          "url": "https://www.motorsportreg.com/calendar/?zip=64068&radius=180",
           "parser": "html",
           "events": 0,
-          "digest": "4b84bead001e69b1ad25c019650c4fea7af653ff9762e4c99c9fd1e177df1ead"
+          "digest": "22787f6b41d33498796431731b042b5705329f7665d5126075a1f64ae445937e"
         }
       ],
       "feeds": [],
       "documents": [],
       "errors": [],
-      "remaining_links": 13
+      "remaining_links": 12
     },
     {
       "source_id": "tsrs-2027-official",
@@ -5581,7 +5651,7 @@
           "url": "https://www.texassprintseries.com/",
           "parser": "html",
           "events": 5,
-          "digest": "132cc051981cdc60782a297947e1da5674df9eff745d6711df6965955b73954d"
+          "digest": "94314c4b5acd83e37abca1ff3f0b8d7567837b4f7f6c1ff91ee238586d627af1"
         }
       ],
       "feeds": [],
@@ -5602,13 +5672,13 @@
           "url": "https://www.texassprintseries.com/round-4/",
           "parser": "html",
           "events": 0,
-          "digest": "9fc545be6a7ae3b599331522013e04a8668216a6a8cedaceeb91d516036b2499"
+          "digest": "275c64e740a8cf608afea966c04d65721f1b1516edf16e22c9d231ab56d32471"
         },
         {
           "url": "https://www.texassprintseries.com/",
           "parser": "html",
           "events": 5,
-          "digest": "132cc051981cdc60782a297947e1da5674df9eff745d6711df6965955b73954d"
+          "digest": "94314c4b5acd83e37abca1ff3f0b8d7567837b4f7f6c1ff91ee238586d627af1"
         }
       ],
       "feeds": [],
@@ -5631,13 +5701,13 @@
           "url": "https://www.texassprintseries.com/round-5/",
           "parser": "html",
           "events": 0,
-          "digest": "dbce5752ae62712241dcebd60bc378904c93130a8d4ee9d05ff6990d35a6c738"
+          "digest": "c64b14f859c00fd5d171495b9a7d5ed9aaf6632f2a702c3af98decca022db8a7"
         },
         {
           "url": "https://www.texassprintseries.com/",
           "parser": "html",
           "events": 5,
-          "digest": "132cc051981cdc60782a297947e1da5674df9eff745d6711df6965955b73954d"
+          "digest": "94314c4b5acd83e37abca1ff3f0b8d7567837b4f7f6c1ff91ee238586d627af1"
         }
       ],
       "feeds": [],
@@ -5660,37 +5730,37 @@
           "url": "https://www.cupkarts.com/schedule/",
           "parser": "html",
           "events": 0,
-          "digest": "f955878b548d9e99a492d6da8f3e97c56df6463490ca7948200645029f4397a2"
+          "digest": "86d716ac7246c9a818b9109080f0fdb3f88a319ac65134e48d3b4439c1a64c1e"
         },
         {
-          "url": "https://www.cupkarts.com/events/2027-winter/",
+          "url": "https://www.cupkarts.com/events/2027e3/",
           "parser": "html",
           "events": 0,
-          "digest": "ab04f6d35aa83be9b52e4718f4d63dc229a6e1810f5eaad00bec396ca1a57b4c"
+          "digest": "acfc02fcd557fa0b8a645a6c4de123e90fda7c6a31e1d48357d922477e70bcbe"
         },
         {
-          "url": "https://www.cupkarts.com/events/spring2027/",
+          "url": "https://www.cupkarts.com/events/canada2027national/",
           "parser": "html",
           "events": 0,
-          "digest": "4d7fe66b698b649bf1397139725e4a774d235b24f6b23faeece6f0fb3186aa25"
+          "digest": "b0ed9f0da59d7b5f42d485f2af562123a75872c360fd7d8dfd2713a603467237"
         },
         {
-          "url": "https://www.cupkarts.com/events/2027e1/",
+          "url": "https://www.cupkarts.com/event-organizer/cup-karts-canada/",
           "parser": "html",
           "events": 0,
-          "digest": "53f5c2e72a3cd520bb9f2e0e441fb7a643f897e2e970930e6e8e6c65dd5c2c96"
+          "digest": "f752c715fb39274c24619d76f173122a6e4100f2d8cabb8b1fc8ad7cadfe2987"
         },
         {
-          "url": "https://www.cupkarts.com/event-organizer/cup-karts-east/",
+          "url": "https://www.cupkarts.com/events/2027e2/",
           "parser": "html",
           "events": 0,
-          "digest": "a6e1c226807a12a0fb8a9dda1d5ec580d1e52436e355f8156877c1a1a63c5fd2"
+          "digest": "0d991dd70d5e8b7c44597f68e8ae204deafe30f65979b82b2b69e9770b99ef01"
         }
       ],
       "feeds": [],
       "documents": [
-        "https://www.cupkarts.com/wp-content/uploads/2025/03/2025-Pre-Tech-Form.pdf",
-        "https://www.cupkarts.com/wp-content/uploads/2026/04/2026-Pre-Tech-CKCD-v0.pdf"
+        "https://www.cupkarts.com/wp-content/uploads/2026/04/2026-Pre-Tech-CKCD-v0.pdf",
+        "https://www.cupkarts.com/wp-content/uploads/2025/03/2025-Pre-Tech-Form.pdf"
       ],
       "errors": [],
       "remaining_links": 14
@@ -5733,33 +5803,35 @@
           "url": "https://www.smka.org/club-schedule/?ical=1",
           "parser": "ics",
           "events": 0,
-          "digest": "989c6ccc5eed74bfc6b424334c77c5cd7da4043e53966a93989f848ddd449afe"
+          "digest": "2bfc09fb212bdff9ded7f6ce5d1fcbf447b4f181715ea1ae9b3ee1b43c22a532"
         },
         {
-          "url": "https://www.smka.org/preliminary-2026-smka-club-racing-season-points-through-race-7/",
+          "url": "https://www.smka.org/wp-json/tribe/events/v1/",
           "parser": "html",
           "events": 0,
-          "digest": "649b3d2d8ee92ce6657f2401be564bcbce626d151426726ad738afc18c521db8"
+          "digest": "875fe0183ded99611eeb6e9ccf1ea1fceaa3e3d8fca57789db7020c681e44d75"
+        },
+        {
+          "url": "https://www.smka.org/club-schedule/",
+          "parser": "html",
+          "events": 0,
+          "digest": "a68631d14f908fe59dce2d8d8bfe50870c273257cf4ab151432e065c41e865aa"
         }
       ],
       "feeds": [
-        "https://www.smka.org/club-schedule/?ical=1"
+        "https://www.smka.org/club-schedule/?ical=1",
+        "http://www.smka.org/club-schedule/month/?ical=1"
       ],
       "documents": [
-        "http://www.smka.org/wp-content/uploads/PRELIMINARY-2026-SMKA-Club-Racing-Season-Points-through-RACE-8.pdf",
-        "http://www.smka.org/wp-content/uploads/PRELIMINARY-2026-SMKA-Club-Racing-Season-Points-through-RACE-7.pdf"
+        "http://www.smka.org/wp-content/uploads/PRELIMINARY-2026-SMKA-Club-Racing-Season-Points-through-RACE-8.pdf"
       ],
       "errors": [
         {
           "url": "http://www.smka.org/wp-content/uploads/PRELIMINARY-2026-SMKA-Club-Racing-Season-Points-through-RACE-8.pdf",
           "error": "ValueError: PDF extraction failed: PDF exceeds eight-page schedule limit"
-        },
-        {
-          "url": "http://www.smka.org/wp-content/uploads/PRELIMINARY-2026-SMKA-Club-Racing-Season-Points-through-RACE-7.pdf",
-          "error": "ValueError: PDF extraction failed: PDF exceeds eight-page schedule limit"
         }
       ],
-      "remaining_links": 7
+      "remaining_links": 13
     },
     {
       "source_id": "montana-karting-2026",
@@ -5880,37 +5952,36 @@
           "url": "https://stockholmkartingcenter.com/events/?ical=1",
           "parser": "ics",
           "events": 0,
-          "digest": "6f77da18d417f362e7ee675513d2cb9f7c44b1c0ad6177eac93b338d4413d0bd"
+          "digest": "3e62793b31ac014d948ef3a4a3a4b52d4214ef50ffe5ab86214eea5abc0615bc"
         },
         {
-          "url": "https://stockholmkartingcenter.com/events/category/upcoming-events/2026-11/",
+          "url": "https://stockholmkartingcenter.com/wp-json/tribe/events/v1/events/?categories=upcoming-events",
           "parser": "html",
           "events": 0,
-          "digest": "216b1f3be9032c253364e9fa175c440638f1c1bf969e55dfc319269e1cff7b66"
+          "digest": "7bef2238f05aecf97fda7a5928a981173b99e85e5850b0288f4fe326c12e1f3a"
         },
         {
-          "url": "https://stockholmkartingcenter.com/events/category/upcoming-events/2027-01/",
+          "url": "https://stockholmkartingcenter.com/parties-and-events/",
           "parser": "html",
           "events": 0,
-          "digest": "08af1672ce9f4eddead7d6fc140766e97180dfe20a8d4676d09a745a88e7bc87"
+          "digest": "46357a1266323e271e79bde3e62e5e698c1c71498537740e884698904cc779e4"
         },
         {
-          "url": "https://stockholmkartingcenter.com/event/closed-for-the-season-2/",
+          "url": "https://stockholmkartingcenter.com/events/",
           "parser": "html",
           "events": 0,
-          "digest": "3dc3096c0d2172c3eaf0a98ec692203915c5de4c8cb81d40b91e44c4630cc10d"
+          "digest": "dade55ab2e8846a78e735f96a6b6abc4639efac8fa59fd6b1d3c003b1586fe48"
         }
       ],
       "feeds": [
-        "https://stockholmkartingcenter.com/events/?ical=1",
-        "https://stockholmkartingcenter.com/event/closed-for-the-season-2/?ical=1"
+        "https://stockholmkartingcenter.com/events/?ical=1"
       ],
       "documents": [
         "http://stockholmkartingcenter.com/wp-content/uploads/2017/03/minor-waiver-form.pdf",
         "https://stockholmkartingcenter.com/wp-content/uploads/2024/11/2025-Class-Structure.pdf"
       ],
       "errors": [],
-      "remaining_links": 9
+      "remaining_links": 6
     },
     {
       "source_id": "formula-kfx-rrcc-2027",
@@ -5974,10 +6045,10 @@
           "digest": "b350c57c8c9d276e046f9787ad8a3088a055492fffda878645df6e049dbafcef"
         },
         {
-          "url": "https://www.roadamerica.com/trans-am-international-gt-featuring-racing-america",
+          "url": "https://www.roadamerica.com/kart-racing-school",
           "parser": "html",
           "events": 0,
-          "digest": "0d84486e10ddba8ce18562388f57efda379e74cea74ffb0f031a46b8a58fd1f9"
+          "digest": "07a8dc35be0bc73d71f89c70fd4b45451e43e3f3cc8ac5acd2840a4475ad7656"
         }
       ],
       "feeds": [],
@@ -6009,7 +6080,7 @@
           "error": "ValueError: Response exceeds size limit"
         }
       ],
-      "remaining_links": 5
+      "remaining_links": 3
     },
     {
       "source_id": "race-rotax-usa-2027",
@@ -6024,7 +6095,7 @@
           "url": "https://www.racerotax.com/2027-rmc-season-update-winter-trophy-location-grand-finals-tickets-and-prizes",
           "parser": "html",
           "events": 0,
-          "digest": "b3c9227999589562cbfac7b0fea471d9ca96555e9b212b3ad5ebe4720bf8393a"
+          "digest": "d5a4827e57b5607ead4673e4392f37989cc824e4b6238f34b80b772f735692e4"
         },
         {
           "url": "https://www.racerotax.com/events",
@@ -6042,7 +6113,7 @@
           "url": "https://www.racerotax.com/skusa-and-karting-solutions-group-partner-to-deliver-more-than-340-000-in-2027-winter-series-and-winter-trophy-prizes-incentives-to-return-value-directly-to-racers-and-teams",
           "parser": "html",
           "events": 0,
-          "digest": "d4b467347f8e7da1f364b24b1813ff8046f96595a763c31dc16a46a4435b4b74"
+          "digest": "2f349f1ef424af41d199aad1746e30c4d5f8e4e9957c5c9b1871b92ab3acd183"
         }
       ],
       "feeds": [],
@@ -6195,7 +6266,7 @@
           "url": "https://www.ikfkarting.com/wp-json/tribe/events/v1/",
           "parser": "html",
           "events": 0,
-          "digest": "57e17bec5bf7c15bb16d108fd5a3f5eaaa998d9602652ddd7249f3ce7c8f8b57"
+          "digest": "5a6b5a6d721eec8193baacd3f2afe77b7d2e83cea65840f24d503acb64896c06"
         }
       ],
       "feeds": [],
@@ -6348,11 +6419,11 @@
       "documents": [],
       "errors": [
         {
-          "url": "https://www.canadiankartingnews.com/competitions/schedule/?728adclick=7",
+          "url": "https://www.canadiankartingnews.com/competitions/schedule/?728adclick=22",
           "error": "ValueError: Cross-domain redirect requires source review"
         },
         {
-          "url": "https://www.canadiankartingnews.com/tracks/warburg-racing-park/?728adclick=7",
+          "url": "https://www.canadiankartingnews.com/tracks/warburg-racing-park/?728adclick=42",
           "error": "ValueError: Cross-domain redirect requires source review"
         }
       ],
@@ -6398,25 +6469,25 @@
           "url": "https://www.caccautosport.org/affiliates/",
           "parser": "html",
           "events": 0,
-          "digest": "9849eb111ecf76686d8f082e63f9e781a838bdac62711881b1d0ba1f8a176f4d"
+          "digest": "e118e084fd647c6db9ac24fafa02ef17787d088fdf3dadf98996db8a69bd6a5e"
         },
         {
-          "url": "https://www.caccautosport.org/race/",
+          "url": "https://www.caccautosport.org/ice-racing/",
           "parser": "html",
           "events": 0,
-          "digest": "e4032739c7541f28a25999cd1ea75f93cc67697c771d030a268e9a2fea97ee2e"
+          "digest": "32384d74e74282c07f4d5972feaa81e537df05987f5a191508317b28d036d71a"
         },
         {
-          "url": "https://www.caccautosport.org/events/",
+          "url": "https://www.caccautosport.org/event-insurance/",
           "parser": "html",
           "events": 0,
-          "digest": "8fd150eecc2c9f04a172df647d02c202b002ea83f03c0300f9be1e0490b3b5d5"
+          "digest": "334f85a13eee157d1b9e6ffee9cd60f5f205e460af0866c617f99522aa209389"
         },
         {
           "url": "https://www.caccautosport.org/wp-json/tribe/events/v1/",
           "parser": "html",
           "events": 0,
-          "digest": "800c73c0fa9ce6c414f9d7d36b42cdb053103076d6c2ac18baba417526370eb6"
+          "digest": "b451f810cff1e7af8f293a524799a6a52936372383fa1188f7cc906161cae1b9"
         }
       ],
       "feeds": [
@@ -6429,7 +6500,7 @@
           "error": "ValueError: Page contains too little usable text"
         }
       ],
-      "remaining_links": 9
+      "remaining_links": 4
     },
     {
       "source_id": "lead-d1c9f9004d",
@@ -6450,19 +6521,19 @@
           "url": "https://hamiltonkartingcomplex.com/events/list/?tribe-bar-date=2026-08-09&ical=1",
           "parser": "ics",
           "events": 0,
-          "digest": "2967e806f293ea81e4084dbee2d65a7705aa8d543c81075c2bf6f1e3f96b9b58"
+          "digest": "08935f1b33e066e2955ac5dce91b095590d79c641cc58ada9d86bc72c30c0303"
         },
         {
-          "url": "https://hamiltonkartingcomplex.com/event/canadian-karting-championship/",
+          "url": "https://hamiltonkartingcomplex.com/event/2-day-race-experience-session-5-august-25-26/",
           "parser": "html",
           "events": 0,
-          "digest": "5a5a93fac488eac95ce6f0c421b4b718c24f7104fa1699e264bbecd9c1f9d563"
+          "digest": "49c773d22072cfdb0dca232a70cecf84ae13314c2d977df176df4dbbee48ad9c"
         },
         {
-          "url": "https://hamiltonkartingcomplex.com/event/2-day-race-experience-session-4-august-19-20/",
+          "url": "https://hamiltonkartingcomplex.com/event/ontario-inter-club-challenge-round-3-hrkc-round-15/",
           "parser": "html",
           "events": 0,
-          "digest": "b97bbc7b5a00ad084ea3c42470d701770c31e01870523ba79445256df96b005e"
+          "digest": "54287bfe2be39de163af7b1386eb6742e770940ba8e720621e87bfd405ad4a1a"
         }
       ],
       "feeds": [
@@ -6476,7 +6547,7 @@
           "error": "ValueError: Page contains too little usable text"
         }
       ],
-      "remaining_links": 27
+      "remaining_links": 28
     },
     {
       "source_id": "lead-3c78c917ed",
@@ -6549,7 +6620,7 @@
           "url": "https://forums.kartpulse.com/c/kart-race-reports/26",
           "parser": "html",
           "events": 0,
-          "digest": "c5c58ad313fe4bdd9ee3f06e8cfc2f5e8f312de27f4056697a1a6792f5e331ca"
+          "digest": "7c6b5b9fa44ff3ab9f70e5dc57ea2571ed2f52c6dcd7dfa6525f84570de67101"
         },
         {
           "url": "https://forums.kartpulse.com/t/sprint-kart-calendar/8718?page=3",
@@ -6558,10 +6629,10 @@
           "digest": "fc16c1077198100604574c7df9f3129561e7f27554237eb7d1a26264ccfa4fbb"
         },
         {
-          "url": "https://forums.kartpulse.com/u/jsipplracing",
+          "url": "https://forums.kartpulse.com/u/Fil.FM_Kart.Racing",
           "parser": "html",
           "events": 0,
-          "digest": "8f08c8c99a9c3304cb1a8aa1b2beb3cd14c148bfea837a51130389e2582561b9"
+          "digest": "b266cdf8805e6e97869f1ed624834d521f6c15e34f4c468fd24d5153524277ee"
         }
       ],
       "feeds": [],
@@ -6664,15 +6735,17 @@
       "country": "Canada",
       "region": "QC",
       "attempted": 1,
-      "pages": [],
-      "feeds": [],
-      "documents": [],
-      "errors": [
+      "pages": [
         {
           "url": "https://www.tagekarting.com/",
-          "error": "HTTPError: HTTP Error 406: Not Acceptable"
+          "parser": "html",
+          "events": 0,
+          "digest": "dc62f5130ea70adab2c7930f6a417be49351090ea90ecfe4d770cea113b4dc42"
         }
       ],
+      "feeds": [],
+      "documents": [],
+      "errors": [],
       "remaining_links": 0
     },
     {
@@ -6729,34 +6802,34 @@
           "digest": "b1f3124253148a1221f14de78f892886c989db92f593f99f0d6c1ddf06090050"
         },
         {
-          "url": "https://amp.motorsportreg.com/calendar/karting/",
+          "url": "https://amp.motorsportreg.com/events/0D0F8CFB-F06F-8D64-1704705CE7D63030/status",
           "parser": "html",
           "events": 0,
-          "digest": "c5c8e9ed7c21b132a0a0e32df9dc70b6eb2c267cda6fd0e00ad2ddf8409c9bf0"
+          "digest": "d7a5b2443f6cd69b530ed2c37a272574c24988690f01885094c037f56e764802"
         },
         {
-          "url": "https://amp.motorsportreg.com/venues/atlanta-motorsports-park-dawsonville-ga",
+          "url": "https://amp.motorsportreg.com/events/amp-moonshine-series-round-1-2-atlanta-motorsports-park-760668",
           "parser": "html",
           "events": 0,
-          "digest": "375d51fa93c7b8667ac0191ef9b0f8939ff7fa80f78687b46c162d777b847fa2"
+          "digest": "cbc595203d9b6c8420cfdfbfd88ddb5d656a6d77600e6249446fbe0b64f1e25c"
         },
         {
-          "url": "https://amp.motorsportreg.com/events/axs-autocross-series-time-attack-may-8-2027-atlanta-motorsports-park-437474",
+          "url": "https://amp.motorsportreg.com/events/axs-autocross-series-time-attack-june-19-2027-atlanta-motorsports-park-224641",
           "parser": "html",
           "events": 0,
-          "digest": "dc423808188247d694f7c9b930547a36237f407df74171244daa6c9b5baa94fa"
+          "digest": "290910bdcf3c51e9e2723d693bc7732f5e46899b3d5b308bfe3c7fbfe3e12f08"
         },
         {
-          "url": "https://amp.motorsportreg.com/index.cfm/event/register.start",
+          "url": "https://amp.motorsportreg.com/calendar",
           "parser": "html",
           "events": 0,
-          "digest": "1ccae44d3533bfeb19d504a70d4433e46ced3ece3c4d9c80df0a07b97e436238"
+          "digest": "b4c4fbe469444578650feeb928157d65856d039e9cefc4880eb894c0bea31e58"
         }
       ],
       "feeds": [],
       "documents": [],
       "errors": [],
-      "remaining_links": 41
+      "remaining_links": 17
     },
     {
       "source_id": "lead-1ac7f4a39f",
@@ -6777,34 +6850,34 @@
           "url": "https://www.cupkarts.com/schedule/",
           "parser": "html",
           "events": 0,
-          "digest": "f955878b548d9e99a492d6da8f3e97c56df6463490ca7948200645029f4397a2"
+          "digest": "86d716ac7246c9a818b9109080f0fdb3f88a319ac65134e48d3b4439c1a64c1e"
         },
         {
-          "url": "https://www.cupkarts.com/events/2027-winter/",
+          "url": "https://www.cupkarts.com/events/2027e3/",
           "parser": "html",
           "events": 0,
-          "digest": "ab04f6d35aa83be9b52e4718f4d63dc229a6e1810f5eaad00bec396ca1a57b4c"
+          "digest": "acfc02fcd557fa0b8a645a6c4de123e90fda7c6a31e1d48357d922477e70bcbe"
         },
         {
-          "url": "https://www.cupkarts.com/events/spring2027/",
+          "url": "https://www.cupkarts.com/events/canada2027national/",
           "parser": "html",
           "events": 0,
-          "digest": "4d7fe66b698b649bf1397139725e4a774d235b24f6b23faeece6f0fb3186aa25"
+          "digest": "b0ed9f0da59d7b5f42d485f2af562123a75872c360fd7d8dfd2713a603467237"
         },
         {
-          "url": "https://www.cupkarts.com/events/2027e1/",
+          "url": "https://www.cupkarts.com/event-organizer/cup-karts-canada/",
           "parser": "html",
           "events": 0,
-          "digest": "53f5c2e72a3cd520bb9f2e0e441fb7a643f897e2e970930e6e8e6c65dd5c2c96"
+          "digest": "f752c715fb39274c24619d76f173122a6e4100f2d8cabb8b1fc8ad7cadfe2987"
         }
       ],
       "feeds": [],
       "documents": [
-        "https://www.cupkarts.com/wp-content/uploads/2025/03/2025-Pre-Tech-Form.pdf",
-        "https://www.cupkarts.com/wp-content/uploads/2026/04/2026-Pre-Tech-CKCD-v0.pdf"
+        "https://www.cupkarts.com/wp-content/uploads/2026/04/2026-Pre-Tech-CKCD-v0.pdf",
+        "https://www.cupkarts.com/wp-content/uploads/2025/03/2025-Pre-Tech-Form.pdf"
       ],
       "errors": [],
-      "remaining_links": 15
+      "remaining_links": 14
     },
     {
       "source_id": "lead-6939777da3",
@@ -6847,327 +6920,258 @@
       "remaining_links": 0
     },
     {
-      "source_id": "found-3a169c66e177",
-      "club": "Colorado Junior Karting Club",
-      "url": "http://www.coloradojuniorkartingclub.com/",
-      "trusted": false,
-      "country": "USA",
-      "region": "",
-      "attempted": 1,
-      "pages": [],
-      "feeds": [],
-      "documents": [],
-      "errors": [
-        {
-          "url": "http://www.coloradojuniorkartingclub.com/",
-          "error": "gaierror: [Errno -2] Name or service not known"
-        }
-      ],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-32fb9ed99c54",
-      "club": "East Lansing Kart Track",
-      "url": "http://www.karttrack.com/index.html",
+      "source_id": "found-bd1bd0ace92d",
+      "club": "http://www.gamebridgegokarts.com/",
+      "url": "http://www.gamebridgegokarts.com/",
       "trusted": false,
       "country": "Canada",
-      "region": "",
-      "attempted": 2,
-      "pages": [
-        {
-          "url": "http://www.karttrack.com/index.html",
-          "parser": "html",
-          "events": 0,
-          "digest": "9c751938b0afb2a40991aa9efb3dedc89f532452b78d772c7387716bb192d149"
-        },
-        {
-          "url": "http://www.karttrack.com/schedule.html",
-          "parser": "html",
-          "events": 0,
-          "digest": "d9e052b69f0e1d567dfea94872939c80e401b59a2e179ab88d8cf232e0dfb77e"
-        }
-      ],
-      "feeds": [],
-      "documents": [],
-      "errors": [],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-aee2f796f852",
-      "club": "http://www.lelievrekarting.com/",
-      "url": "http://www.lelievrekarting.com/",
-      "trusted": false,
-      "country": "Canada",
-      "region": "",
-      "attempted": 1,
-      "pages": [],
-      "feeds": [],
-      "documents": [],
-      "errors": [
-        {
-          "url": "http://www.lelievrekarting.com/",
-          "error": "ValueError: Cross-domain redirect requires source review"
-        }
-      ],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-b640d0aa13bc",
-      "club": "Michigan Kart Club",
-      "url": "http://www.michigankartclub.com/mkc.htm",
-      "trusted": false,
-      "country": "Canada",
-      "region": "",
-      "attempted": 1,
-      "pages": [],
-      "feeds": [],
-      "documents": [],
-      "errors": [
-        {
-          "url": "http://www.michigankartclub.com/mkc.htm",
-          "error": "gaierror: [Errno -2] Name or service not known"
-        }
-      ],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-792366c8cf55",
-      "club": "Northern California Karters",
-      "url": "http://www.nckroadracing.com/",
-      "trusted": false,
-      "country": "USA",
-      "region": "",
-      "attempted": 2,
-      "pages": [
-        {
-          "url": "http://www.nckroadracing.com/",
-          "parser": "html",
-          "events": 0,
-          "digest": "f2d82420a520b57c33dd599444fe55fb30c5206b498917b6ff4155415a931f0e"
-        },
-        {
-          "url": "http://www.nckroadracing.com/home",
-          "parser": "html",
-          "events": 0,
-          "digest": "f2d82420a520b57c33dd599444fe55fb30c5206b498917b6ff4155415a931f0e"
-        }
-      ],
-      "feeds": [],
-      "documents": [],
-      "errors": [],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-687328084df9",
-      "club": "Newton Kart Club",
-      "url": "http://www.newtonkartklub.com/",
-      "trusted": false,
-      "country": "USA",
-      "region": "",
-      "attempted": 2,
-      "pages": [
-        {
-          "url": "http://www.newtonkartklub.com/",
-          "parser": "html",
-          "events": 0,
-          "digest": "ffc9e1b1c51df55cc803423c2cddceb7c73473d5a170e71fe189794a3359ad3a"
-        },
-        {
-          "url": "https://www.newtonkartklub.com/2021-kart-schedule/",
-          "parser": "html",
-          "events": 0,
-          "digest": "14cb09af66563b97c951184df5ca0bd665ba436bc4798ac980c8dd66cdc4fd06"
-        }
-      ],
-      "feeds": [],
-      "documents": [],
-      "errors": [],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-019c0e69cfe0",
-      "club": "http://www.peterboroughkartway.com",
-      "url": "http://www.peterboroughkartway.com/",
-      "trusted": false,
-      "country": "Canada",
-      "region": "",
-      "attempted": 1,
-      "pages": [
-        {
-          "url": "http://www.peterboroughkartway.com/",
-          "parser": "html",
-          "events": 0,
-          "digest": "c05f975137cefb73d697d94c1e632cb9e9aca4b37b72ad9eac6e054002fa1304"
-        }
-      ],
-      "feeds": [],
-      "documents": [],
-      "errors": [],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-238e342bfe07",
-      "club": "Portland Karting Association",
-      "url": "http://www.portlandkarting.com/",
-      "trusted": false,
-      "country": "USA",
       "region": "",
       "attempted": 5,
       "pages": [
         {
-          "url": "http://www.portlandkarting.com/",
+          "url": "http://www.gamebridgegokarts.com/",
           "parser": "html",
           "events": 0,
-          "digest": "1207ff31ead651bce6e18726d28c321957c4fda3adc5277d4ced9b2bc605a264"
+          "digest": "421b86384f15822bf7f98eb2637d3da1b01af0ba349dadb2ee4ac97643322d71"
         },
         {
-          "url": "http://www.portlandkarting.com/moto-racing",
+          "url": "https://gamebridgegokarts.com/bmp-racing-school/",
           "parser": "html",
           "events": 0,
-          "digest": "b1c29eac89e67b45a29198cc5205b27ac33d8d2e57a726b57f5fa87e55fd8730"
+          "digest": "9aa84956ef8eb227f10a671cfd75626805008b97c38e217c8cbd82f5995c20b9"
         },
         {
-          "url": "http://www.portlandkarting.com/calendar",
+          "url": "https://gamebridgegokarts.com/parties-events/",
           "parser": "html",
           "events": 0,
-          "digest": "c609d0e6710849e0a75b281c4034a3d4129b81fa94bf6fab5b965cb2b26c2a02"
+          "digest": "d82b226c14379d85ad4cec48164560681c1e90e4702db6ee7e0519e0507151b2"
         },
         {
-          "url": "http://www.portlandkarting.com/kart-sprint-racing",
+          "url": "https://gamebridgegokarts.com/club-racing/",
           "parser": "html",
           "events": 0,
-          "digest": "8dae04be00c76d89e07b5b7273f84309bee42116e303907adcccd041d051208c"
+          "digest": "9b833e3cbac772ab0a186db6ba5fd0a711e3b9a5deca61330ed405845d592eac"
         }
       ],
-      "feeds": [],
-      "documents": [],
+      "feeds": [
+        "https://gamebridgegokarts.com/events/?ical=1"
+      ],
+      "documents": [
+        "https://gamebridgegokarts.com/wp-content/uploads/2026/03/TKC-2026-Schedule-260312-2.pdf",
+        "https://gamebridgegokarts.com/wp-content/uploads/2026/03/TKC-2026-Supplemental-Rules-260312.pdf",
+        "http://gamebridgegokarts.com/wp-content/uploads/2022/05/fillable-TECH-FORM_Technical_Inspection_Self-Declaration_Form.pdf"
+      ],
       "errors": [
         {
-          "url": "http://www.portlandkarting.com/sprint-racing",
-          "error": "HTTPError: HTTP Error 404: Not Found"
+          "url": "https://gamebridgegokarts.com/events/?ical=1",
+          "error": "ValueError: Page contains too little usable text"
+        }
+      ],
+      "remaining_links": 6
+    },
+    {
+      "source_id": "found-762dd309afdc",
+      "club": "Toronto Kart Club",
+      "url": "http://www.gamebridgegokarts.com/club-racing/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 5,
+      "pages": [
+        {
+          "url": "http://www.gamebridgegokarts.com/club-racing/",
+          "parser": "html",
+          "events": 0,
+          "digest": "9b833e3cbac772ab0a186db6ba5fd0a711e3b9a5deca61330ed405845d592eac"
+        },
+        {
+          "url": "https://gamebridgegokarts.com/wp-content/uploads/2026/03/TKC-2026-Schedule-260312-2.pdf",
+          "parser": "pdf-text",
+          "events": 0,
+          "pdf_pages": 1,
+          "notice": "PDF layout failed; plain-text candidates require review",
+          "digest": "c09a4b25a66e87b85477cfc45ff734817dd76ba31e5014ba783f76d409de58b2"
+        },
+        {
+          "url": "https://gamebridgegokarts.com/club-racing/",
+          "parser": "html",
+          "events": 0,
+          "digest": "9b833e3cbac772ab0a186db6ba5fd0a711e3b9a5deca61330ed405845d592eac"
+        },
+        {
+          "url": "https://gamebridgegokarts.com/bmp-racing-school/",
+          "parser": "html",
+          "events": 0,
+          "digest": "9aa84956ef8eb227f10a671cfd75626805008b97c38e217c8cbd82f5995c20b9"
+        }
+      ],
+      "feeds": [
+        "https://gamebridgegokarts.com/events/?ical=1"
+      ],
+      "documents": [
+        "https://gamebridgegokarts.com/wp-content/uploads/2026/03/TKC-2026-Schedule-260312-2.pdf",
+        "https://gamebridgegokarts.com/wp-content/uploads/2026/03/TKC-2026-Supplemental-Rules-260312.pdf",
+        "http://gamebridgegokarts.com/wp-content/uploads/2022/05/fillable-TECH-FORM_Technical_Inspection_Self-Declaration_Form.pdf"
+      ],
+      "errors": [
+        {
+          "url": "https://gamebridgegokarts.com/events/?ical=1",
+          "error": "ValueError: Page contains too little usable text"
         }
       ],
       "remaining_links": 4
     },
     {
-      "source_id": "found-874867ddf340",
-      "club": "http://www.saskatoonkartracers.com/",
-      "url": "http://www.saskatoonkartracers.com/",
+      "source_id": "found-727f4012de9d",
+      "club": "http://www.innisfilkartclub.ca/",
+      "url": "http://www.innisfilkartclub.ca/",
       "trusted": false,
       "country": "Canada",
       "region": "",
       "attempted": 1,
-      "pages": [],
-      "feeds": [],
-      "documents": [],
-      "errors": [
-        {
-          "url": "http://www.saskatoonkartracers.com/",
-          "error": "HTTPError: HTTP Error 444: "
-        }
-      ],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-e285b2be6cdf",
-      "club": "http://www.saskkartclub.com/",
-      "url": "http://www.saskkartclub.com/",
-      "trusted": false,
-      "country": "Canada",
-      "region": "",
-      "attempted": 1,
-      "pages": [],
-      "feeds": [],
-      "documents": [],
-      "errors": [
-        {
-          "url": "http://www.saskkartclub.com/",
-          "error": "ValueError: robots.txt disallows retrieval"
-        }
-      ],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-7a213f8841e8",
-      "club": "Mission Raceway Park",
-      "url": "http://www.sccbc.net/fan-info/track-map/",
-      "trusted": false,
-      "country": "Canada",
-      "region": "",
-      "attempted": 5,
       "pages": [
         {
-          "url": "http://www.sccbc.net/fan-info/track-map/",
+          "url": "http://www.innisfilkartclub.ca/",
           "parser": "html",
           "events": 0,
-          "digest": "a66765c05f1cb2a3c0280b7c64d0a02287cdb8546f823eaef75c422f91e54f48"
-        },
-        {
-          "url": "https://www.sccbc.net/calendar/driver-information/",
-          "parser": "html",
-          "events": 0,
-          "digest": "d7b178c83fa6bfb48e6b3f5b7b0c7aa51d35f65c8ea7bbf2474cce650961ad0a"
-        },
-        {
-          "url": "https://www.sccbc.net/calendar/schedule/",
-          "parser": "html",
-          "events": 0,
-          "digest": "865714c91be645b126451f15a8831566f694ccaeb2482fc83481b13104076446"
-        },
-        {
-          "url": "https://www.sccbc.net/data/2026/Event_Package_CACC_1_Apr_11-12_2026.pdf",
-          "parser": "pdf-text",
-          "events": 0,
-          "pdf_pages": 6,
-          "notice": null,
-          "digest": "9d663703dcbb255ae7235c7dfe02ff8558f8b16e23ab406560ad9f8d983d3b37"
-        },
-        {
-          "url": "https://www.sccbc.net/data/2026/Event_Package_CACC_6_Oct_3-4_2026.pdf",
-          "parser": "pdf-text",
-          "events": 0,
-          "pdf_pages": 6,
-          "notice": null,
-          "digest": "93a92215829d3b89571fb0f028e0d343c31476b99c3607293b6ab52015728da4"
+          "digest": "0b444a3cd0bdfba8c2fce44531ce111666dc7b5480878d9e383fa808376441aa"
         }
       ],
       "feeds": [],
       "documents": [
-        "https://www.sccbc.net/data/Supplemental_Regs/CACC_Race_Supplemental_Regs.pdf",
-        "https://www.sccbc.net/data/Supplemental_Regs/CACC_Time_Attack_Supplemental_Regs.pdf",
-        "https://www.sccbc.net/data/Supplemental_Regs/ICSCC_Supplemental_Regs.pdf",
-        "https://www.sccbc.net/data/2026/Event_Package_CACC_1_Apr_11-12_2026.pdf",
-        "https://www.sccbc.net/data/2026/Pit_Assignments_CACC_1.pdf",
-        "https://www.sccbc.net/data/results/byevent/20260411.pdf",
-        "https://www.sccbc.net/data/2026/Event_Package_CACC_2_May_9-10_2026.pdf",
-        "https://www.sccbc.net/data/2026/Pit_Assignments_CACC_2.pdf",
-        "https://www.sccbc.net/data/2026/Event_Package_CACC_3_Jun_20-21_2026.pdf",
-        "https://www.sccbc.net/data/2026/Pit_Assignments_CACC_3.pdf",
-        "https://www.sccbc.net/data/results/byevent/20260620.pdf",
-        "https://www.sccbc.net/data/2026/Event_Package_CACC_4_Jul_18-19_2026.pdf",
-        "https://www.sccbc.net/data/2026/Pit_Assignments_CACC_4.pdf",
-        "https://www.sccbc.net/data/2026/Event_Package_CACC_5_Sep_12-13_2026.pdf",
-        "https://www.sccbc.net/data/2026/Pit_Assignments_CACC_5.pdf",
-        "https://www.sccbc.net/data/2026/Event_Package_CACC_6_Oct_3-4_2026.pdf",
-        "https://www.sccbc.net/data/2026/Pit_Assignments_CACC_6.pdf"
+        "https://www.innisfilkartclub.ca/_files/ugd/05fd1c_44e69bde5cf34baa875f8a204838adfe.pdf",
+        "https://www.innisfilkartclub.ca/_files/ugd/05fd1c_07ba38664c794304a7551966b4b97da7.pdf",
+        "https://www.innisfilkartclub.ca/_files/ugd/05fd1c_d2bd3b46f9a24dd1999969ac316a8070.pdf",
+        "https://www.innisfilkartclub.ca/_files/ugd/05fd1c_28e6ff0cbc7c46b99637e869b787cdae.pdf",
+        "https://www.innisfilkartclub.ca/_files/ugd/05fd1c_42473ba5d406459eaa6ccae342e67762.pdf",
+        "https://www.innisfilkartclub.ca/_files/ugd/05fd1c_7886fb44866e4db3a1577e6ab7a23bdd.pdf",
+        "https://www.innisfilkartclub.ca/_files/ugd/05fd1c_2d1657d154f14ecaabd480cb9a138f37.pdf",
+        "https://www.innisfilkartclub.ca/_files/ugd/05fd1c_43b378a93676435abf6cf1113729225c.pdf",
+        "https://www.innisfilkartclub.ca/_files/ugd/05fd1c_c0a69e693ee7430fa33cdae62f0ec030.pdf",
+        "https://www.innisfilkartclub.ca/_files/ugd/05fd1c_82539e49d7e84bb0b1a047bd4428eaf7.pdf"
       ],
       "errors": [],
-      "remaining_links": 22
+      "remaining_links": 0
     },
     {
-      "source_id": "found-96a01950d49a",
-      "club": "Shasta Kart Club",
-      "url": "http://www.shastakartklub.com/",
+      "source_id": "found-1036f9dc4ac4",
+      "club": "http://www.kartingpaintballthetford.ca",
+      "url": "http://www.kartingpaintballthetford.ca/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
+      "errors": [
+        {
+          "url": "http://www.kartingpaintballthetford.ca/",
+          "error": "gaierror: [Errno -2] Name or service not known"
+        }
+      ],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-68d7e04cf79c",
+      "club": "http://www.kartingquebec.ca",
+      "url": "http://www.kartingquebec.ca/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
+      "errors": [
+        {
+          "url": "http://www.kartingquebec.ca/",
+          "error": "gaierror: [Errno -5] No address associated with hostname"
+        }
+      ],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-c4a5f22681a0",
+      "club": "http://www.kawarthadurhamkartclub.com",
+      "url": "http://www.kawarthadurhamkartclub.com/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
+      "errors": [
+        {
+          "url": "http://www.kawarthadurhamkartclub.com/",
+          "error": "gaierror: [Errno -2] Name or service not known"
+        }
+      ],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-ced8a2c4f568",
+      "club": "http://www.kcr-karting.com/",
+      "url": "http://www.kcr-karting.com/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 2,
+      "pages": [
+        {
+          "url": "http://www.kcr-karting.com/",
+          "parser": "html",
+          "events": 0,
+          "digest": "bb1e6e3faf41470f014231386551c6319b039cad1fd7095fe09bb9d9810fa0b9"
+        },
+        {
+          "url": "https://www.kcr-karting.com/course-club-kcr-karting-cckk",
+          "parser": "html",
+          "events": 0,
+          "digest": "1e9d6588a6249e18bf702539ceced899b11d2db34a0a4777709d5e34f4b983ff"
+        }
+      ],
+      "feeds": [],
+      "documents": [
+        "https://www.kcr-karting.com/_files/ugd/caa93d_a1052ac5f44f4eb5b0c326580996b1dd.pdf"
+      ],
+      "errors": [],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-87b53668b46c",
+      "club": "Kerman Kart Club",
+      "url": "http://www.kermankartclub.com/",
+      "trusted": false,
+      "country": "USA",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
+      "errors": [
+        {
+          "url": "http://www.kermankartclub.com/",
+          "error": "gaierror: [Errno -2] Name or service not known"
+        }
+      ],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-faef0060f840",
+      "club": "Los Angeles Kart Club",
+      "url": "http://www.lakc.org/",
       "trusted": false,
       "country": "USA",
       "region": "",
       "attempted": 1,
       "pages": [
         {
-          "url": "http://www.shastakartklub.com/",
+          "url": "http://www.lakc.org/",
           "parser": "html",
           "events": 0,
-          "digest": "40cde07115f96ed6d6fd99a28499d84f954ea260a639b83c2b2579fb9d4fddf2"
+          "digest": "56f1535a2ce069f9615dfe1b7d0fe919ac0ff052ebcd79986809ace9c7979427"
         }
       ],
       "feeds": [],
@@ -7176,297 +7180,230 @@
       "remaining_links": 0
     },
     {
-      "source_id": "found-7edc141884ee",
-      "club": "http://www.shkarting.com",
-      "url": "http://www.shkarting.com/",
+      "source_id": "found-09334becd35a",
+      "club": "http://www.torontokartclub.com",
+      "url": "http://www.torontokartclub.com/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [
+        {
+          "url": "http://www.torontokartclub.com/",
+          "parser": "html",
+          "events": 0,
+          "digest": "620476d990546c29b5eaa17162b19aad556653327ef35b8a551a329e59d15ea9"
+        }
+      ],
+      "feeds": [],
+      "documents": [],
+      "errors": [],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-76ebdf1c4fd9",
+      "club": "http://www.victoriakarting.com/",
+      "url": "http://www.victoriakarting.com/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
+      "errors": [
+        {
+          "url": "http://www.victoriakarting.com/",
+          "error": "gaierror: [Errno -2] Name or service not known"
+        }
+      ],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-aa457993dd36",
+      "club": "http://www.westcoastkartclub.com/",
+      "url": "http://www.westcoastkartclub.com/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
+      "errors": [
+        {
+          "url": "http://www.westcoastkartclub.com/",
+          "error": "HTTPError: HTTP Error 500: Internal Server Error"
+        }
+      ],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-fc34ee87ff90",
+      "club": "http://www.westwoodkarting.org",
+      "url": "http://www.westwoodkarting.org/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
+      "errors": [
+        {
+          "url": "http://www.westwoodkarting.org/",
+          "error": "gaierror: [Errno -2] Name or service not known"
+        }
+      ],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-f322eaf17f2a",
+      "club": "https://calspeedkarting.com/event-calendar/",
+      "url": "https://calspeedkarting.com/event-calendar/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://calspeedkarting.com/event-calendar/",
+          "error": "URLError: <urlopen error timed out>"
+        }
+      ],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-931a389f150f",
+      "club": "https://icarexperience.ca/activities/karting/",
+      "url": "https://icarexperience.ca/activities/karting/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://icarexperience.ca/activities/karting/",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-49f136485c2f",
+      "club": "Ron Fellows Karting Championship",
+      "url": "https://ronfellowskarting.com/",
       "trusted": false,
       "country": "Canada",
       "region": "",
       "attempted": 5,
       "pages": [
         {
-          "url": "http://www.shkarting.com/",
+          "url": "https://ronfellowskarting.com/",
           "parser": "html",
           "events": 0,
-          "digest": "e355ade961b82f044b4d0ddb54b31959fc5db69ce0e07a4bd292552e12c9d25c"
+          "digest": "2eed99346b4f90cb7e13ad7ce49c7325dd0296753afdad454f1786a9d3c91f6d"
         },
         {
-          "url": "http://www.shkarting.com/about/calendrier",
+          "url": "https://ronfellowskarting.com/news/nolan-bower-set-for-radford-racing-school-this-weekend",
           "parser": "html",
           "events": 0,
-          "digest": "489eccf7a47e062eec1b92c5f4f34b7d2d898654d1e41bd24e0c37e62d5efe73"
+          "digest": "8185c2d749f857488d51f23e9d7519169f4b2806357fb35ad3f75b235ad841fd"
         },
         {
-          "url": "http://www.shkarting.com/karting-comp%C3%A9tition/sh_racing_team",
+          "url": "https://ronfellowskarting.com/ckc-message-board",
           "parser": "html",
           "events": 0,
-          "digest": "33a013337b7dc022c8fbfaf21ed4931b1a18d9d98ca9e46669db01e665698c81"
+          "digest": "1e003e41b5382b22acc05a02faba9dffd4d1fc629af4ddf96b10736f2939077c"
         },
         {
-          "url": "http://www.shkarting.com/karting-comp%C3%A9tition/sh_racing_team/sh-karting-sodikart",
+          "url": "https://ronfellowskarting.com/news/ron-fellows-karting-championship-schedule-is-set-for-2024",
           "parser": "html",
           "events": 0,
-          "digest": "85aebde050c90d89efd71a77eb6d46c6ee1c1103622dc6c34e307d29f47e8986"
-        },
-        {
-          "url": "http://www.shkarting.com/karting-comp%C3%A9tition/sh_racing_team/sh-autosport",
-          "parser": "html",
-          "events": 0,
-          "digest": "fe7da6472dfccd2c46ea487087f34eecd0d0469b96f2efed66d9c1da6fae705f"
+          "digest": "7bdd49c1e23a9413f42862b463188ebb6fddf0d8bf96d70a7452d152258f2b73"
         }
       ],
       "feeds": [],
-      "documents": [],
-      "errors": [],
-      "remaining_links": 0
+      "documents": [
+        "https://ronfellowskarting.com/s/2026-08-12-CKC-SCHEDULE-V2-ALL-DAYS.pdf",
+        "https://ronfellowskarting.com/s/2026-CKC-Kart-Self-Declaration-EN-FR-V2.pdf",
+        "https://ronfellowskarting.com/s/2026-CKC-Supplementary-Regulations-2026-07-15-V1.pdf",
+        "https://ronfellowskarting.com/s/2026-CKC-Kart-Bulletin-01.pdf",
+        "https://ronfellowskarting.com/s/2026-CKC-Kart-Bulletin-02.pdf",
+        "https://ronfellowskarting.com/s/2026-CKC-Kart-Bulletin-03-V2.pdf"
+      ],
+      "errors": [
+        {
+          "url": "https://ronfellowskarting.com/s/2026-08-12-CKC-SCHEDULE-V2-ALL-DAYS.pdf",
+          "error": "ValueError: Cross-domain redirect requires source review"
+        }
+      ],
+      "remaining_links": 1
     },
     {
-      "source_id": "found-6ee8d6cf0a71",
-      "club": "Santa Maria Karting Association",
-      "url": "http://www.smka.org/",
+      "source_id": "found-0f4295e8e23e",
+      "club": "Motomaster Canadian Karting Championship",
+      "url": "https://ronfellowskarting.com/schedule/canadian-karting-championships",
       "trusted": false,
-      "country": "USA",
+      "country": "Canada",
       "region": "",
       "attempted": 5,
       "pages": [
         {
-          "url": "http://www.smka.org/",
+          "url": "https://ronfellowskarting.com/schedule/canadian-karting-championships",
           "parser": "html",
           "events": 0,
-          "digest": "22149f5227d4d3ba463fc9960f8770e9fb0c1b6b7df4b0471b9e16a962e41263"
+          "digest": "f62051167ac18940bea819af37786c11fa6644460e4289c10f711c83e7b025d3"
         },
         {
-          "url": "http://www.smka.org/club-schedule/?ical=1",
+          "url": "https://ronfellowskarting.com/schedule/canadian-karting-championships?format=ical",
           "parser": "ics",
           "events": 0,
-          "digest": "e8a175a50d4b82726b5b987291ece7b41a7ca1ed687f70c75b652dedb3e12815"
+          "digest": "c29a38f5005b7ba919db89dbc2f53d53b8e2b52b459a3567982ef5810629a66d"
         },
         {
-          "url": "http://www.smka.org/wp-json/tribe/events/v1/",
+          "url": "https://ronfellowskarting.com/registration",
           "parser": "html",
           "events": 0,
-          "digest": "cccb0af6f7347dafd2e89ad868994e6a48d0ab7ca15d69c534ffa8bcc2dd7abb"
+          "digest": "01f2e672edacc0dd7ed71557d79b56a8142f1363f97dfc9f99ba283af8101358"
         },
         {
-          "url": "http://www.smka.org/preliminary-2026-smka-club-racing-season-points-through-race-8/",
+          "url": "https://ronfellowskarting.com/schedule/mrfkc-event-4",
           "parser": "html",
           "events": 0,
-          "digest": "9635ed7b274972f6e5a54783d33e80c40034713d00a94cf8a96ab1f93d5fc22b"
+          "digest": "2a8db670918c3999d1caa5c96dec84650b1f321923a780b01010019c97b6312a"
         }
       ],
       "feeds": [
-        "http://www.smka.org/club-schedule/?ical=1"
+        "https://ronfellowskarting.com/schedule/canadian-karting-championships?format=ical",
+        "https://ronfellowskarting.com/schedule/mrfkc-event-4?format=ical"
       ],
       "documents": [
-        "http://www.smka.org/wp-content/uploads/PRELIMINARY-2026-SMKA-Club-Racing-Season-Points-through-RACE-8.pdf"
+        "https://ronfellowskarting.com/s/2023-MCKC-Supplementary-Regulations-V1-2023-08-08.pdf",
+        "https://ronfellowskarting.com/s/2023-MCKC-SCHEDULE-V1-2023-08-02.pdf",
+        "https://ronfellowskarting.com/s/2026-CKC-Kart-Self-Declaration-EN-FR-V2.pdf",
+        "https://ronfellowskarting.com/s/2026-CKC-Supplementary-Regulations-2026-07-15-V1.pdf",
+        "https://ronfellowskarting.com/s/2023-MRFKC-Event-4-Mont-Tremblant-Schedule.pdf",
+        "https://ronfellowskarting.com/s/2023-MRFKC-Kart-Bulletin-03-Mont-Tremblant.pdf"
       ],
       "errors": [
         {
-          "url": "http://www.smka.org/wp-content/uploads/PRELIMINARY-2026-SMKA-Club-Racing-Season-Points-through-RACE-8.pdf",
-          "error": "ValueError: PDF extraction failed: PDF exceeds eight-page schedule limit"
+          "url": "https://ronfellowskarting.com/s/2023-MCKC-SCHEDULE-V1-2023-08-02.pdf",
+          "error": "ValueError: Cross-domain redirect requires source review"
         }
       ],
-      "remaining_links": 5
+      "remaining_links": 6
     },
     {
-      "source_id": "found-f805bc3b732d",
-      "club": "Southern Oregon Karters",
-      "url": "http://www.sokarters.org/",
-      "trusted": false,
-      "country": "USA",
-      "region": "",
-      "attempted": 1,
-      "pages": [],
-      "feeds": [],
-      "documents": [],
-      "errors": [
-        {
-          "url": "http://www.sokarters.org/",
-          "error": "HTTPError: HTTP Error 503: Service Unavailable"
-        }
-      ],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-067191b0419f",
-      "club": "Spokane Kart Racing Association",
-      "url": "http://www.spokanekarting.org/",
-      "trusted": false,
-      "country": "USA",
-      "region": "",
-      "attempted": 2,
-      "pages": [
-        {
-          "url": "http://www.spokanekarting.org/",
-          "parser": "html",
-          "events": 0,
-          "digest": "047577000bb8860bf63fa33ac25c244157fafde4fe84bbb1c5954ec229100744"
-        },
-        {
-          "url": "https://www.spokanekarting.org/racing-schedule/",
-          "parser": "html",
-          "events": 0,
-          "digest": "b2f23297f58ce6b35d8a68d7eb5b13e1377d252824db7d02ecf6b4b7c48f64d1"
-        }
-      ],
-      "feeds": [],
-      "documents": [
-        "https://www.spokanekarting.org/wp-content/uploads/2026/05/Pit-Request-Form-2026-1.pdf",
-        "https://www.spokanekarting.org/wp-content/uploads/2026/05/2026-SKRA-Rules-Final-2026-Shane-Edit.pdf"
-      ],
-      "errors": [],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-6ea7b71a8887",
-      "club": "Sudbury Kart Club",
-      "url": "http://www.sudburykartclub.com/",
-      "trusted": false,
-      "country": "Canada",
-      "region": "",
-      "attempted": 2,
-      "pages": [
-        {
-          "url": "http://www.sudburykartclub.com/",
-          "parser": "html",
-          "events": 0,
-          "digest": "1523925b5adc0f789939391d7a5e2377439e63a2431cfb90148b698d5d8443f2"
-        },
-        {
-          "url": "https://sudburykartclub.com/race-results/",
-          "parser": "html",
-          "events": 0,
-          "digest": "58839714c0a8cc9612d9b61ecfea64c6371d2ed8585010dbc6916d3d561cb1f6"
-        }
-      ],
-      "feeds": [],
-      "documents": [
-        "https://sudburykartclub.com/wp-content/uploads/2022/06/Fuel-Reminders-4.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2026/08/SKC-Event-Regulations-Night-Race.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2021/12/2021-Champ-Points.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2022/12/2022-champ-points-1.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2023/11/2023-champ-points.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2024/10/Official-2024-champ-points-2.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2025/10/Sudbury-Kart-Club-2025-Points-Standings.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2026/10/Sudbury-Kart-Club-2026-Final-Points-1.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2021/02/5w_of_karting.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2026/03/2026-Membership-Application.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2026/03/2026-SKC-Race-Registration-and-Self-Tech.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2026/03/SKC-Self-Tech.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2026/04/SKC-Supplementary-Regulations-2026.pdf",
-        "https://sudburykartclub.com/wp-content/uploads/2026/04/SKC-Kid-Kart-Guidelines-2026.pdf"
-      ],
-      "errors": [],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-eca6095fdd72",
-      "club": "http://www.sudburykartways.com/",
-      "url": "http://www.sudburykartways.com/",
-      "trusted": false,
-      "country": "Canada",
-      "region": "",
-      "attempted": 1,
-      "pages": [
-        {
-          "url": "http://www.sudburykartways.com/",
-          "parser": "html",
-          "events": 0,
-          "digest": "c6b2da5beaa03fda0bf44e527fe911d2f2a55c797e4e50b9aac9324a5741c278"
-        }
-      ],
-      "feeds": [],
-      "documents": [],
-      "errors": [],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-6b3071f54ddf",
-      "club": "Tri-City Kart Club",
-      "url": "http://www.tckc.net/",
-      "trusted": false,
-      "country": "USA",
-      "region": "",
-      "attempted": 3,
-      "pages": [
-        {
-          "url": "http://www.tckc.net/",
-          "parser": "html",
-          "events": 0,
-          "digest": "6917e03b3195d76cd5baed4dcc6cad778b4ae699c68fc1994784adcdb106a2fa"
-        },
-        {
-          "url": "https://www.tckc.net/schedule",
-          "parser": "html",
-          "events": 0,
-          "digest": "b03b60c6c99771405b0413fbe1993e002a1c1289ec905935b6449a4e27e22616"
-        },
-        {
-          "url": "https://www.tckc.net/_files/ugd/a7db0c_04ba348ee8c241c3b4270c1fde933869.pdf",
-          "parser": "pdf-text",
-          "events": 0,
-          "pdf_pages": 2,
-          "notice": null,
-          "digest": "f635148887178199af92d9ed00e972ce40e378dee3336372c2b5700d35e4b9ca"
-        }
-      ],
-      "feeds": [],
-      "documents": [
-        "https://www.tckc.net/_files/ugd/a7db0c_d7d087f235f649c8831c1bd201e7854e.pdf",
-        "https://www.tckc.net/_files/ugd/a7db0c_04ba348ee8c241c3b4270c1fde933869.pdf"
-      ],
-      "errors": [],
-      "remaining_links": 0
-    },
-    {
-      "source_id": "found-9558202a0684",
-      "club": "Canadian Karting News",
-      "url": "https://canadiankartingnews.com/",
-      "trusted": false,
-      "country": "Canada",
-      "region": "",
-      "attempted": 5,
-      "pages": [
-        {
-          "url": "https://canadiankartingnews.com/",
-          "parser": "html",
-          "events": 0,
-          "digest": "048f1e72888b93b51a854161f87a0c1de52e68327ea175ea8007db9a02a7cb26"
-        },
-        {
-          "url": "https://www.canadiankartingnews.com/2027-schedule-update-cup-karts-canada-reveal-their-dates-and-locations/",
-          "parser": "html",
-          "events": 0,
-          "digest": "03c0f5c46d2ea19676acdd0f643700a11047ed7be34527f2b1c1d138294ad11c"
-        },
-        {
-          "url": "https://www.canadiankartingnews.com/racing-returns-to-lombardy-karting-this-weekend-with-plenty-of-optimism/",
-          "parser": "html",
-          "events": 0,
-          "digest": "830d8bca464d85dbca016e2ec7b520704285d1d6951df9a848c3e892df79edac"
-        },
-        {
-          "url": "https://www.canadiankartingnews.com/watch-live-rotax-grand-finals-thursday-heat-racing-action/",
-          "parser": "html",
-          "events": 0,
-          "digest": "af6f9d23128b02b19ba7edfcff9e10f5be78c62eabb945f656079df30c73ff6d"
-        },
-        {
-          "url": "https://www.canadiankartingnews.com/competitions/schedule/",
-          "parser": "html",
-          "events": 0,
-          "digest": "bedfae049db3d5876e4e1917b40d5f278d779e5f3260c43a5b7dcda62842380f"
-        }
-      ],
-      "feeds": [],
-      "documents": [],
-      "errors": [],
-      "remaining_links": 9
-    },
-    {
-      "source_id": "found-c58fe23d85f5",
-      "club": "2026 Annual Waiver",
-      "url": "https://pointpeleekartingclub.speedwaiver.com/tjeya",
+      "source_id": "found-00a5459ad862",
+      "club": "South Sask Kart Club",
+      "url": "https://saskkartclub.com/",
       "trusted": false,
       "country": "Canada",
       "region": "",
@@ -7476,103 +7413,162 @@
       "documents": [],
       "errors": [
         {
-          "url": "https://pointpeleekartingclub.speedwaiver.com/tjeya",
-          "error": "ValueError: Page contains too little usable text"
+          "url": "https://saskkartclub.com/",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'saskkartclub.com'. (_ssl.c:1011)>"
         }
       ],
       "remaining_links": 0
     },
     {
-      "source_id": "found-bef4f4e68ae9",
-      "club": "asncanada.ca/karting",
-      "url": "https://www.asncanada.ca/karting",
+      "source_id": "found-6c93b39afe20",
+      "club": "Apex",
+      "url": "https://www.apexkartingchampionships.com/",
       "trusted": false,
-      "country": "Canada",
+      "country": "USA",
       "region": "",
-      "attempted": 5,
+      "attempted": 1,
       "pages": [
         {
-          "url": "https://www.asncanada.ca/karting",
+          "url": "https://www.apexkartingchampionships.com/",
           "parser": "html",
           "events": 0,
-          "digest": "48069d0e1ffcc097182302adebf740b1ca99e94332ecfe0ee14ebfd31934009e"
-        },
-        {
-          "url": "https://www.asncanada.ca/fia-iracing-promotion",
-          "parser": "html",
-          "events": 0,
-          "digest": "87aeda33fcf8cc46effee42f865bb62558abe1639457dd69bae9f34977fddf15"
-        },
-        {
-          "url": "https://www.asncanada.ca/esportscalendar",
-          "parser": "html",
-          "events": 0,
-          "digest": "b86d001f45f4e10ee59dd3058f552fcdf7fe506dc099db28743b67b5cddca541"
-        },
-        {
-          "url": "https://www.asncanada.ca/series-event-affiliation",
-          "parser": "html",
-          "events": 0,
-          "digest": "e541cc32742c973fc6cba75726e56c8cb624e255d4be00779717b276631852f7"
+          "digest": "03ca54959f8e5e079e02815bad0f781d742b8b1c7d59fdfba9051b1f19769164"
         }
       ],
       "feeds": [],
       "documents": [
-        "https://www.asncanada.ca/s/Affiliation-Request-For-National-EventSeries.pdf",
-        "https://www.asncanada.ca/s/GDS-ASN-Kart-Club-Affiliation-Form-2024-zcez.pdf"
+        "https://www.apexkartingchampionships.com/_files/ugd/61c02d_e7c9849446734515bd0009e4902f2f88.pdf"
       ],
+      "errors": [],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-7be8cb3e0f7c",
+      "club": "https://www.area27.ca/kartplex/",
+      "url": "https://www.area27.ca/kartplex/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
       "errors": [
         {
-          "url": "https://www.asncanada.ca/s/Affiliation-Request-For-National-EventSeries.pdf",
+          "url": "https://www.area27.ca/kartplex/",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "remaining_links": 0
+    },
+    {
+      "source_id": "found-965e4f1a8873",
+      "club": "Hamilton Regional Kart Club",
+      "url": "https://www.cameronmotorsports.com/hamilton-regional-kart-club/",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 1,
+      "pages": [],
+      "feeds": [],
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://www.cameronmotorsports.com/hamilton-regional-kart-club/",
           "error": "ValueError: Cross-domain redirect requires source review"
         }
       ],
       "remaining_links": 0
     },
     {
-      "source_id": "found-446186e160cb",
-      "club": "Lombardy Raceway Karting Club (LRKC)",
-      "url": "https://www.lrkartingclub.com/",
+      "source_id": "found-c62317467bc8",
+      "club": "Our karting circuits all over the world | PGK Design",
+      "url": "https://www.pgkart.com/en/works/",
       "trusted": false,
       "country": "Canada",
       "region": "",
       "attempted": 5,
       "pages": [
         {
-          "url": "https://www.lrkartingclub.com/",
+          "url": "https://www.pgkart.com/en/works/",
           "parser": "html",
           "events": 0,
-          "digest": "9ddd8b2a0a97ab71f52957baac72676e7854b1996508adaee19778d1970370d3"
+          "digest": "f0d36ef95c1ab0aa3f478ad661280d43527baf341cdbe93663766d7add0d5758"
         },
         {
-          "url": "https://www.lrkartingclub.com/2026-season-schedule",
+          "url": "https://www.pgkart.com/en/works/hq-racing/",
           "parser": "html",
           "events": 0,
-          "digest": "f641d95113f845d8be3fb4ce168d477a5e37168b8f1f700cc6d21aa5ae52e728"
+          "digest": "f0bc5db58aea30ca1dda1e618fd4a8f0199e43a7425b6f96586ecabf4184eb22"
         },
         {
-          "url": "https://www.lrkartingclub.com/2026-season-schedule/race-6-september-12-13",
+          "url": "https://www.pgkart.com/en/works/joka-racing/",
           "parser": "html",
           "events": 0,
-          "digest": "1ed40305e6c1f1372e2328fbe661679bb39dce208c9b46021fb9c5dfc30927e8"
+          "digest": "a8715f9db501e77b109d936d797ce643f360bb1c9df6ae9f49d6168cc7482dd9"
         },
         {
-          "url": "https://www.lrkartingclub.com/2026-season-schedule/race-4-and-5-august-8-9",
+          "url": "https://www.pgkart.com/en/works/indoor-kart-track-chargers-racing-leonding-austria/",
           "parser": "html",
           "events": 0,
-          "digest": "7dfe3254c9dcfece3637a330ebd142d66a5688d15a46c0e6b794a75cd69ec5cc"
+          "digest": "bb2d16306403d06e5d77cbf4696d582742296bd77ed8f1a0da0d1028af8c9319"
         },
         {
-          "url": "https://www.lrkartingclub.com/2026-season-schedule/race-3-june-13-14",
+          "url": "https://www.pgkart.com/en/works/go-kart-circuit-volta-racing-labs-zopopan-mexico/",
           "parser": "html",
           "events": 0,
-          "digest": "42771c1441d15e1b24ad4edf3ab89d95dd1664e3178ce3f18cd4ab390e59bb3e"
+          "digest": "7a5c237db64f5a03c7722a5e5155d4c04292d160a89083ad89c53a5e32026747"
         }
       ],
       "feeds": [],
       "documents": [],
       "errors": [],
-      "remaining_links": 3
+      "remaining_links": 8
+    },
+    {
+      "source_id": "found-e3e7f3107588",
+      "club": "Sodi kart RT10 - SODIKART",
+      "url": "https://www.sodikart.com/en-gb/karts/rental/rt10-42.html",
+      "trusted": false,
+      "country": "Canada",
+      "region": "",
+      "attempted": 5,
+      "pages": [
+        {
+          "url": "https://www.sodikart.com/en-gb/karts/rental/rt10-42.html",
+          "parser": "html",
+          "events": 0,
+          "digest": "55404fd91de012a495e268f4889eab3c42f32027c9395d4d91f9aafcf127b4df"
+        },
+        {
+          "url": "https://www.sodikart.com/en-gb/3mk-events-c14.html",
+          "parser": "html",
+          "events": 0,
+          "digest": "ce8a6c16fa8406e3a89bbdc9df60a82d49f8637b4148a709eaa3f3c7db1ff0d8"
+        },
+        {
+          "url": "https://www.sodikart.com/en-gb/karts/features/ergonomy/f1-steering-wheel-52.html",
+          "parser": "html",
+          "events": 0,
+          "digest": "81d5d86f381fb37970db05b59d716536668ee7a27dd7d3d4ac4e6e6f026faf0f"
+        },
+        {
+          "url": "https://www.sodikart.com/en-gb/karts/racing/",
+          "parser": "html",
+          "events": 0,
+          "digest": "f4f9d7c1696ea0d612fad37727e8878d5175d00ea696622970c2362316ad7890"
+        },
+        {
+          "url": "https://www.sodikart.com/en-gb/sodi-racing-team-c24.html",
+          "parser": "html",
+          "events": 0,
+          "digest": "0af3d8bdadbbd6611f75e01c0f5b874625ef027cf72e407df26b810e41ce3c1a"
+        }
+      ],
+      "feeds": [],
+      "documents": [],
+      "errors": [],
+      "remaining_links": 26
     },
     {
       "source_id": "found-468b1cc02fdd",
@@ -7734,22 +7730,22 @@
           "digest": "1ed40305e6c1f1372e2328fbe661679bb39dce208c9b46021fb9c5dfc30927e8"
         },
         {
-          "url": "http://lrkartingclub.com/2026-season-schedule/race-6-september-12-13",
+          "url": "http://lrkartingclub.com/2026-season-schedule/race-3-june-13-14",
           "parser": "html",
           "events": 0,
-          "digest": "1ed40305e6c1f1372e2328fbe661679bb39dce208c9b46021fb9c5dfc30927e8"
+          "digest": "42771c1441d15e1b24ad4edf3ab89d95dd1664e3178ce3f18cd4ab390e59bb3e"
         },
         {
-          "url": "http://lrkartingclub.com/2026-season-schedule/race-4-and-5-august-8-9",
+          "url": "http://lrkartingclub.com/2026-season-schedule/race-2-may-30-31",
           "parser": "html",
           "events": 0,
-          "digest": "7dfe3254c9dcfece3637a330ebd142d66a5688d15a46c0e6b794a75cd69ec5cc"
+          "digest": "fef32a537a299bf650c9825b515cf3dbc370b9cc278101ca87bef42db7e9a2a2"
         }
       ],
       "feeds": [],
       "documents": [],
       "errors": [],
-      "remaining_links": 6
+      "remaining_links": 7
     },
     {
       "source_id": "found-8627c8c6e905",
