@@ -1171,7 +1171,7 @@
           },
           {
             "start": "^(?P<year>20\\d{2}) California ProKart Challenge\\n(?=Round)",
-            "end": "^All content Copyright",
+            "end": "^20\\d{2} (?:Texas Sprint Racing Series|RMC Winter Trophy|RMC America's Trophy|RMC US Trophy Final)|^All content Copyright",
             "row": "^Round (?P<event>\\d+(?:/\\d+)?)\\n(?P<date>[A-Z][a-z]+ \\d{1,2}-\\d{1,2})\\n(?P<venue>[^\\n]+)$",
             "name": "SKUSA California ProKart Challenge Round {event}",
             "identity": "PKC-{event}",
@@ -1191,6 +1191,38 @@
                   "addressCountry": "USA",
                   "addressRegion": "FL",
                   "addressLocality": "Orlando"
+                }
+              },
+              "Phoenix Kart Racing Association": {
+                "name": "Phoenix Kart Racing Association",
+                "address": {
+                  "addressCountry": "USA",
+                  "addressRegion": "AZ",
+                  "addressLocality": "Glendale"
+                }
+              },
+              "Buttonwillow Raceway Kart Track": {
+                "name": "Buttonwillow Raceway Kart Track",
+                "address": {
+                  "addressCountry": "USA",
+                  "addressRegion": "CA",
+                  "addressLocality": "Buttonwillow"
+                }
+              },
+              "Sonoma Raceway Karting Center": {
+                "name": "Sonoma Raceway Karting Center",
+                "address": {
+                  "addressCountry": "USA",
+                  "addressRegion": "CA",
+                  "addressLocality": "Sonoma"
+                }
+              },
+              "Spring Mountain Karting Complex": {
+                "name": "Spring Mountain Karting Complex",
+                "address": {
+                  "addressCountry": "USA",
+                  "addressRegion": "NV",
+                  "addressLocality": "Pahrump"
                 }
               }
             },
