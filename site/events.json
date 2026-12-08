@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "curated_snapshot": "2026-11-14",
   "coverage_note": "Coverage is expanding across Canada, USA and Mexico. Automated listings come from structured organizer calendars and event pages; check official details before travel.",
   "auto_imported": 31,
@@ -7287,6 +7287,23 @@
       "registration_reminder_url": "/reminders/a5232adcd8e3.ics"
     },
     {
+      "start": "2027-05-14",
+      "end": "2027-05-16",
+      "name": "CKNA East Round 1 2027",
+      "organizer": "Cup Karts North America",
+      "venue": "Quaker City Motorsports Park",
+      "city": "Salem",
+      "region": "OH",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "Briggs LO206",
+      "source": "https://www.cupkarts.com/ckna-news/cknas-2027-east-schedule/",
+      "notes": "Official December 3 2026 CKNA East announcement; optional Friday practice and Saturday/Sunday racing.",
+      "id": "c27ea5700001"
+    },
+    {
       "start": "2027-05-15",
       "end": "2027-05-15",
       "name": "COTF Club Series Winchester Round 5",
@@ -7525,6 +7542,23 @@
       "registration_reminder_url": "/reminders/0f2e5890d1b7.ics"
     },
     {
+      "start": "2027-06-18",
+      "end": "2027-06-20",
+      "name": "CKNA East Round 2 2027",
+      "organizer": "Cup Karts North America",
+      "venue": "Kelly's Motorsports Park",
+      "city": "Batavia",
+      "region": "NY",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "Briggs LO206",
+      "source": "https://www.cupkarts.com/ckna-news/cknas-2027-east-schedule/",
+      "notes": "Official December 3 2026 CKNA East announcement; optional Friday practice and Saturday/Sunday racing.",
+      "id": "c27ea5700002"
+    },
+    {
       "start": "2027-06-25",
       "end": "2027-06-27",
       "name": "CKNA Canada Division Round 1 2027",
@@ -7699,6 +7733,23 @@
       "notes": "",
       "id": "7866f6399c7c",
       "registration_reminder_url": "/reminders/7866f6399c7c.ics"
+    },
+    {
+      "start": "2027-07-16",
+      "end": "2027-07-18",
+      "name": "CKNA East Round 3 2027",
+      "organizer": "Cup Karts North America",
+      "venue": "Lafayette Motorsports Park",
+      "city": "Lafayette",
+      "region": "NY",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "Briggs LO206",
+      "source": "https://www.cupkarts.com/ckna-news/cknas-2027-east-schedule/",
+      "notes": "Official December 3 2026 CKNA East announcement; optional Friday practice and Saturday/Sunday racing.",
+      "id": "c27ea5700003"
     },
     {
       "start": "2027-07-18",
@@ -7955,6 +8006,23 @@
       "notes": "Official 2027 club points calendar; subject to change.",
       "id": "80d1dabffd82",
       "registration_reminder_url": "/reminders/80d1dabffd82.ics"
+    },
+    {
+      "start": "2027-08-20",
+      "end": "2027-08-22",
+      "name": "CKNA East Round 4 2027",
+      "organizer": "Cup Karts North America",
+      "venue": "Oakland Valley Race Park",
+      "city": "Cuddebackville",
+      "region": "NY",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "Briggs LO206",
+      "source": "https://www.cupkarts.com/ckna-news/cknas-2027-east-schedule/",
+      "notes": "Official December 3 2026 CKNA East announcement; optional Friday practice and Saturday/Sunday racing.",
+      "id": "c27ea5700004"
     },
     {
       "name": "Championship Race Round 5",
