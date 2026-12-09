@@ -2795,6 +2795,25 @@
       "season_declarations": [],
       "reviewed_on": "2026-11-25",
       "evidence": "https://grandjunctionmotorspeedway.com/racing/"
+    },
+    {
+      "id": "route66sprint",
+      "name": "Route 66 Sprint Series",
+      "aliases": [
+        "Route 66 Kart Racing"
+      ],
+      "country": "USA",
+      "region": "WI",
+      "venue": "Multiple venues",
+      "city": "",
+      "primary_url": "https://www.route66kartracing.com/schedule/",
+      "source_ids": [
+        "route66-sprint-series"
+      ],
+      "scope_status": "eligible",
+      "scope_reason": "Official multi-state owner-kart sprint championship",
+      "verification": "reviewed_organizer",
+      "season_declarations": []
     }
   ]
 }
