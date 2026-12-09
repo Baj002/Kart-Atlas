@@ -2064,6 +2064,20 @@
       "auto_import": false,
       "level": "Regional",
       "category": "Official owner-kart sprint championship schedule; verify race dates and venues before import."
+    },
+    {
+      "id": "route66-sprint-series",
+      "club": "Route 66 Sprint Series",
+      "country": "USA",
+      "region": "WI",
+      "city": "",
+      "venue": "Multiple venues",
+      "url": "https://www.route66kartracing.com/schedule/",
+      "mode": "watch",
+      "auto_import": false,
+      "level": "Regional",
+      "category": "Owner-kart sprint series; multi-state calendar; exclude awards banquet",
+      "verified_on": "2026-12-09"
     }
   ]
 }
