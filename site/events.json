@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "curated_snapshot": "2026-11-14",
   "coverage_note": "Coverage is expanding across Canada, USA and Mexico. Automated listings come from structured organizer calendars and event pages; check official details before travel.",
   "auto_imported": 31,
@@ -7159,6 +7159,23 @@
       "registration_reminder_url": "/reminders/67be2bafce1d.ics"
     },
     {
+      "start": "2027-04-30",
+      "end": "2027-05-02",
+      "name": "Route 66 Sprint Series — New Castle",
+      "organizer": "Route 66 Sprint Series",
+      "venue": "New Castle Motorsports Park",
+      "city": "New Castle",
+      "region": "IN",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.route66kartracing.com/schedule/",
+      "notes": "Official 2027 series schedule; class details pending. Awards banquet excluded.",
+      "id": "r6620270430a"
+    },
+    {
       "start": "2027-05-01",
       "end": "2027-05-01",
       "name": "BRKC 2027 Championship Round 2",
@@ -7559,6 +7576,23 @@
       "id": "c27ea5700002"
     },
     {
+      "start": "2027-06-18",
+      "end": "2027-06-20",
+      "name": "Route 66 Sprint Series — Dousman",
+      "organizer": "Route 66 Sprint Series",
+      "venue": "Mill-Rite Raceway",
+      "city": "Dousman",
+      "region": "WI",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.route66kartracing.com/schedule/",
+      "notes": "Official 2027 series schedule; class details pending. Awards banquet excluded.",
+      "id": "r6620270618a"
+    },
+    {
       "start": "2027-06-25",
       "end": "2027-06-27",
       "name": "CKNA Canada Division Round 1 2027",
@@ -7750,6 +7784,23 @@
       "source": "https://www.cupkarts.com/ckna-news/cknas-2027-east-schedule/",
       "notes": "Official December 3 2026 CKNA East announcement; optional Friday practice and Saturday/Sunday racing.",
       "id": "c27ea5700003"
+    },
+    {
+      "start": "2027-07-16",
+      "end": "2027-07-18",
+      "name": "Route 66 Sprint Series — Shawano",
+      "organizer": "Route 66 Sprint Series",
+      "venue": "USAIR Motorsports Raceway",
+      "city": "Shawano",
+      "region": "WI",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.route66kartracing.com/schedule/",
+      "notes": "Official 2027 series schedule; class details pending. Awards banquet excluded.",
+      "id": "r6620270716a"
     },
     {
       "start": "2027-07-18",
@@ -7951,6 +8002,23 @@
       "last_verified": "2026-11-09",
       "status": "scheduled",
       "registration_reminder_url": "/reminders/94d7a39be9da.ics"
+    },
+    {
+      "start": "2027-08-13",
+      "end": "2027-08-15",
+      "name": "Route 66 Sprint Series — Plymouth",
+      "organizer": "Route 66 Sprint Series",
+      "venue": "Briggs & Stratton Motorplex",
+      "city": "Plymouth",
+      "region": "WI",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.route66kartracing.com/schedule/",
+      "notes": "Official 2027 series schedule; class details pending. Awards banquet excluded.",
+      "id": "r6620270813a"
     },
     {
       "start": "2027-08-14",
@@ -8198,6 +8266,23 @@
       "notes": "",
       "id": "40f000a599f0",
       "registration_reminder_url": "/reminders/40f000a599f0.ics"
+    },
+    {
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "name": "Route 66 Sprint Series — Sheridan",
+      "organizer": "Route 66 Sprint Series",
+      "venue": "Norway Motorsports Park",
+      "city": "Sheridan",
+      "region": "IL",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.route66kartracing.com/schedule/",
+      "notes": "Official 2027 series schedule; class details pending. Awards banquet excluded.",
+      "id": "r6620270917a"
     },
     {
       "start": "2027-09-18",
