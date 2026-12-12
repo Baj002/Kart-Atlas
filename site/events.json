@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "curated_snapshot": "2026-11-14",
   "coverage_note": "Coverage is expanding across Canada, USA and Mexico. Automated listings come from structured organizer calendars and event pages; check official details before travel.",
   "auto_imported": 31,
@@ -8377,8 +8377,8 @@
       "registration_reminder_url": "/reminders/e20c2c6e791e.ics"
     },
     {
-      "start": "2027-09-30",
-      "end": "2027-10-03",
+      "start": "2027-10-01",
+      "end": "2027-10-04",
       "name": "CKNA Grand Nationals 11",
       "organizer": "Cup Karts North America",
       "venue": "New Castle Motorsports Park",
@@ -8389,8 +8389,8 @@
       "format": "Sprint",
       "verification": "Official",
       "classes": "Briggs LO206",
-      "source": "https://www.cupkarts.com/ckna-news/2027-summer-nats-announcement/",
-      "notes": "Official published 2027 organizer calendar; subject to change.",
+      "source": "https://www.cupkarts.com/events/grand-nationals-11-new-castle-in/",
+      "notes": "Official CKNA event page and calendar verified 2026-12-12; subject to change.",
       "id": "b3299f2514d3",
       "registration_reminder_url": "/reminders/b3299f2514d3.ics"
     },
