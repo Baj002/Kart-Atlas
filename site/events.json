@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "curated_snapshot": "2026-11-14",
   "coverage_note": "Coverage is expanding across Canada, USA and Mexico. Automated listings come from structured organizer calendars and event pages; check official details before travel.",
   "auto_imported": 31,
@@ -6146,7 +6146,7 @@
       "registration_reminder_url": "/reminders/4208ae2b35c9.ics"
     },
     {
-      "start": "2026-12-29",
+      "start": "2026-12-28",
       "end": "2026-12-30",
       "name": "WKA Daytona KartWeek — Circuit Karting",
       "organizer": "World Karting Association",
@@ -6159,10 +6159,10 @@
       "verification": "Official",
       "classes": "Briggs LO206; Micro Swift; Mini Swift; KA100",
       "source": "https://www.worldkarting.com/daytona-kartweek/daytona-kartweek-sprint/",
-      "notes": "Circuit-kart race days December 29–30. Move-in December 27; practice and qualifying December 28. Excludes separate dirt and long-circuit road-racing programs.",
+      "notes": "Official sprint registration window Dec 28–30; practice and qualifying Dec 28; race days Dec 29–30; move-in Dec 27 excluded. Separate dirt and road programs excluded.",
       "id": "17f87c6b741a",
       "registration_url": "https://raceselect.com/wka/2027?tag=sprint",
-      "last_verified": "2026-10-19",
+      "last_verified": "2026-12-15",
       "registration_reminder_url": "/reminders/17f87c6b741a.ics"
     },
     {
