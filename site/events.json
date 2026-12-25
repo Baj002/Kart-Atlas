@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-25",
   "curated_snapshot": "2026-11-14",
   "coverage_note": "Coverage is expanding across Canada, USA and Mexico. Automated listings come from structured organizer calendars and event pages; check official details before travel.",
   "auto_imported": 31,
@@ -6806,6 +6806,23 @@
       "registration_reminder_url": "/reminders/b4747467fb2a.ics"
     },
     {
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "name": "OSKCS 2027 Round 1",
+      "organizer": "Portland Karting Association",
+      "venue": "The MAC Track",
+      "city": "McMinnville",
+      "region": "OR",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.portlandkarting.com/",
+      "notes": "Official 2027 organizer calendar verified 2026-12-25.",
+      "id": "oskcs-2027-03-21"
+    },
+    {
       "start": "2027-03-27",
       "end": "2027-03-27",
       "name": "COTF Club Series Whiteland Round 1",
@@ -6942,6 +6959,23 @@
       "notes": "Verified against Tri-C Karters official 2027 Club Series schedule on 2026-11-21; existing JSON record retained.",
       "id": "6fdf655644b7",
       "registration_reminder_url": "/reminders/6fdf655644b7.ics"
+    },
+    {
+      "start": "2027-04-04",
+      "end": "2027-04-04",
+      "name": "OSKCS 2027 Round 2",
+      "organizer": "Portland Karting Association",
+      "venue": "Pat's Acres Racing Complex",
+      "city": "Canby",
+      "region": "OR",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.portlandkarting.com/",
+      "notes": "Official 2027 organizer calendar verified 2026-12-25.",
+      "id": "oskcs-2027-04-04"
     },
     {
       "start": "2027-04-09",
@@ -7091,6 +7125,23 @@
       "notes": "Official organizer 2027 calendar verified 2026-12-01; registration and class details subject to organizer confirmation.",
       "id": "d0702f883cb4",
       "registration_reminder_url": "/reminders/d0702f883cb4.ics"
+    },
+    {
+      "start": "2027-04-25",
+      "end": "2027-04-25",
+      "name": "OSKCS 2027 Round 3",
+      "organizer": "Portland Karting Association",
+      "venue": "The MAC Track",
+      "city": "McMinnville",
+      "region": "OR",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.portlandkarting.com/",
+      "notes": "Official 2027 organizer calendar verified 2026-12-25.",
+      "id": "oskcs-2027-04-25"
     },
     {
       "start": "2027-04-30",
@@ -7430,6 +7481,23 @@
       "registration_reminder_url": "/reminders/f02611c9395e.ics"
     },
     {
+      "start": "2027-05-30",
+      "end": "2027-05-30",
+      "name": "OSKCS 2027 Round 4",
+      "organizer": "Portland Karting Association",
+      "venue": "The MAC Track",
+      "city": "McMinnville",
+      "region": "OR",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.portlandkarting.com/",
+      "notes": "Official 2027 organizer calendar verified 2026-12-25.",
+      "id": "oskcs-2027-05-30"
+    },
+    {
       "start": "2027-06-05",
       "end": "2027-06-06",
       "name": "ROK Fest West",
@@ -7466,6 +7534,23 @@
       "notes": "Verified against Tri-C Karters official 2027 Club Series schedule on 2026-11-21; existing JSON record retained.",
       "id": "ded42368c5ba",
       "registration_reminder_url": "/reminders/ded42368c5ba.ics"
+    },
+    {
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "name": "OSKCS 2027 Round 5 — Beaver Cup",
+      "organizer": "Portland Karting Association",
+      "venue": "Pat's Acres Racing Complex",
+      "city": "Canby",
+      "region": "OR",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.portlandkarting.com/",
+      "notes": "Official 2027 organizer calendar verified 2026-12-25.",
+      "id": "oskcs-2027-06-05"
     },
     {
       "start": "2027-06-11",
@@ -7731,6 +7816,23 @@
       "notes": "Official organizer 2027 calendar verified 2026-12-01; registration and class details subject to organizer confirmation.",
       "id": "4fd510119b6b",
       "registration_reminder_url": "/reminders/4fd510119b6b.ics"
+    },
+    {
+      "start": "2027-07-11",
+      "end": "2027-07-11",
+      "name": "OSKCS 2027 Round 6",
+      "organizer": "Portland Karting Association",
+      "venue": "The MAC Track",
+      "city": "McMinnville",
+      "region": "OR",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.portlandkarting.com/",
+      "notes": "Official 2027 organizer calendar verified 2026-12-25.",
+      "id": "oskcs-2027-07-11"
     },
     {
       "start": "2027-07-15",
@@ -8177,6 +8279,23 @@
       "registration_reminder_url": "/reminders/62de6208f174.ics"
     },
     {
+      "start": "2027-08-29",
+      "end": "2027-08-29",
+      "name": "OSKCS 2027 Round 7",
+      "organizer": "Portland Karting Association",
+      "venue": "The MAC Track",
+      "city": "McMinnville",
+      "region": "OR",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.portlandkarting.com/",
+      "notes": "Official 2027 organizer calendar verified 2026-12-25.",
+      "id": "oskcs-2027-08-29"
+    },
+    {
       "start": "2027-09-03",
       "end": "2027-09-05",
       "name": "CKNA Canada Division Round 3 Finale 2027",
@@ -8229,6 +8348,23 @@
       "notes": "Verified against Tri-C Karters official 2027 Club Series schedule on 2026-11-21; existing JSON record retained.",
       "id": "b20d9781dd51",
       "registration_reminder_url": "/reminders/b20d9781dd51.ics"
+    },
+    {
+      "start": "2027-09-04",
+      "end": "2027-09-04",
+      "name": "OSKCS 2027 Round 8 — Night Race",
+      "organizer": "Portland Karting Association",
+      "venue": "Pat's Acres Racing Complex",
+      "city": "Canby",
+      "region": "OR",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.portlandkarting.com/",
+      "notes": "Official 2027 organizer calendar verified 2026-12-25.",
+      "id": "oskcs-2027-09-04"
     },
     {
       "start": "2027-09-11",
@@ -8339,6 +8475,23 @@
       "notes": "Official 2027 club points calendar; subject to change.",
       "id": "a658f6d85dd4",
       "registration_reminder_url": "/reminders/a658f6d85dd4.ics"
+    },
+    {
+      "start": "2027-09-19",
+      "end": "2027-09-19",
+      "name": "OSKCS 2027 Round 9",
+      "organizer": "Portland Karting Association",
+      "venue": "The MAC Track",
+      "city": "McMinnville",
+      "region": "OR",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.portlandkarting.com/",
+      "notes": "Official 2027 organizer calendar verified 2026-12-25.",
+      "id": "oskcs-2027-09-19"
     },
     {
       "start": "2027-09-25",
@@ -8502,6 +8655,23 @@
       "id": "4dcc481785ea",
       "last_verified": "2026-11-09",
       "registration_reminder_url": "/reminders/4dcc481785ea.ics"
+    },
+    {
+      "start": "2027-10-17",
+      "end": "2027-10-17",
+      "name": "OSKCS 2027 Round 10",
+      "organizer": "Portland Karting Association",
+      "venue": "Pat's Acres Racing Complex",
+      "city": "Canby",
+      "region": "OR",
+      "country": "USA",
+      "level": "Regional",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://www.portlandkarting.com/",
+      "notes": "Official 2027 organizer calendar verified 2026-12-25.",
+      "id": "oskcs-2027-10-17"
     },
     {
       "start": "2027-10-20",
