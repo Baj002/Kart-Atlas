@@ -196,7 +196,7 @@
       "region": "OR",
       "city": "Portland",
       "venue": "Pat's Acres / MAC Track",
-      "url": "https://raceselect.com/pka/2026",
+      "url": "https://raceselect.com/pka/2027",
       "mode": "watch",
       "auto_import": false
     },
@@ -633,7 +633,7 @@
     {
       "id": "portland-official",
       "club": "Portland Karting Association",
-      "url": "https://www.portlandkarting.com/events",
+      "url": "https://www.portlandkarting.com/schedule",
       "country": "USA",
       "region": "OR",
       "city": "Various",
