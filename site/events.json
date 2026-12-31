@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-31",
   "curated_snapshot": "2026-11-14",
   "coverage_note": "Coverage is expanding across Canada, USA and Mexico. Automated listings come from structured organizer calendars and event pages; check official details before travel.",
   "auto_imported": 31,
@@ -7445,6 +7445,23 @@
       "registration_reminder_url": "/reminders/ef01a3b0d1af.ics"
     },
     {
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "name": "NHKA 2027 Race 1",
+      "organizer": "NHKA Racing Series",
+      "venue": "Canaan Motor Club",
+      "city": "Canaan",
+      "region": "NH",
+      "country": "USA",
+      "level": "Club",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://nhka.net/schedule/",
+      "notes": "Official 2027 organizer schedule; subject to change.",
+      "id": "4e484b661c24"
+    },
+    {
       "start": "2027-05-28",
       "end": "2027-05-30",
       "name": "CKNA Canadian Four-Cycle Nationals 2027",
@@ -7678,6 +7695,23 @@
       "id": "r6620270618a"
     },
     {
+      "start": "2027-06-19",
+      "end": "2027-06-20",
+      "name": "NHKA 2027 Races 2 & 3",
+      "organizer": "NHKA Racing Series",
+      "venue": "Canaan Motor Club",
+      "city": "Canaan",
+      "region": "NH",
+      "country": "USA",
+      "level": "Club",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://nhka.net/schedule/",
+      "notes": "Official 2027 organizer schedule; subject to change.",
+      "id": "4e484b1d1134"
+    },
+    {
       "start": "2027-06-25",
       "end": "2027-06-27",
       "name": "CKNA Canada Division Round 1 2027",
@@ -7903,6 +7937,23 @@
       "source": "https://www.route66kartracing.com/schedule/",
       "notes": "Official 2027 series schedule; class details pending. Awards banquet excluded.",
       "id": "r6620270716a"
+    },
+    {
+      "start": "2027-07-17",
+      "end": "2027-07-18",
+      "name": "NHKA 2027 Race 4 — Kartmania",
+      "organizer": "NHKA Racing Series",
+      "venue": "Canaan Motor Club",
+      "city": "Canaan",
+      "region": "NH",
+      "country": "USA",
+      "level": "Club",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://nhka.net/schedule/",
+      "notes": "Official 2027 organizer schedule; subject to change.",
+      "id": "4e484b619246"
     },
     {
       "start": "2027-07-18",
@@ -8160,6 +8211,23 @@
       "registration_reminder_url": "/reminders/9acd0d3268d8.ics"
     },
     {
+      "start": "2027-08-14",
+      "end": "2027-08-15",
+      "name": "NHKA 2027 Races 5 & 6",
+      "organizer": "NHKA Racing Series",
+      "venue": "Canaan Motor Club",
+      "city": "Canaan",
+      "region": "NH",
+      "country": "USA",
+      "level": "Club",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://nhka.net/schedule/",
+      "notes": "Official 2027 organizer schedule; subject to change.",
+      "id": "4e484b50f3db"
+    },
+    {
       "start": "2027-08-15",
       "end": "2027-08-15",
       "name": "BRKC 2027 Championship Round 10",
@@ -8384,6 +8452,23 @@
       "id": "1038d9353930",
       "last_verified": "2026-11-09",
       "registration_reminder_url": "/reminders/1038d9353930.ics"
+    },
+    {
+      "start": "2027-09-11",
+      "end": "2027-09-12",
+      "name": "NHKA 2027 Races 7 & 8",
+      "organizer": "NHKA Racing Series",
+      "venue": "Canaan Motor Club",
+      "city": "Canaan",
+      "region": "NH",
+      "country": "USA",
+      "level": "Club",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://nhka.net/schedule/",
+      "notes": "Official 2027 organizer schedule; subject to change.",
+      "id": "4e484b2fce7a"
     },
     {
       "start": "2027-09-17",
@@ -8655,6 +8740,23 @@
       "id": "4dcc481785ea",
       "last_verified": "2026-11-09",
       "registration_reminder_url": "/reminders/4dcc481785ea.ics"
+    },
+    {
+      "start": "2027-10-16",
+      "end": "2027-10-16",
+      "name": "NHKA 2027 Race 9",
+      "organizer": "NHKA Racing Series",
+      "venue": "Canaan Motor Club",
+      "city": "Canaan",
+      "region": "NH",
+      "country": "USA",
+      "level": "Club",
+      "format": "Sprint",
+      "verification": "Official",
+      "classes": "",
+      "source": "https://nhka.net/schedule/",
+      "notes": "Official 2027 organizer schedule; subject to change.",
+      "id": "4e484bccdb24"
     },
     {
       "start": "2027-10-17",
